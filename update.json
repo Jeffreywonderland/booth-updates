@@ -1,6 +1,6 @@
 {
-  "version": "0.23.0",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.23.0.zip",
-  "sha256": "e71c64cd0d6f7c73eac4b89d4fc229e4929b6de048a5e9a81c6010410cede342",
-  "notes": "New: 'Already synced (Syncaila)' option keeps every camera exactly where the XML puts it: no re-analysis, no drift changes"
+  "version": "0.24.0",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.24.0.zip",
+  "sha256": "93449553a8329d26a47f8b5dfe3c04e0d98d75899d9e773a37d305c8fd61b524",
+  "notes": "Pans (left/right/up/down) on any shot; new 'flow' style and 'Slow drift' moves modelled on the Club Space reference"
 }
