@@ -1,6 +1,6 @@
 {
-  "version": "0.20.2",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.20.2.zip",
-  "sha256": "c1551e386bc8acbadd5a2ef44b8a8736fc3483e6ea26501f12a7e1602a70dedf",
-  "notes": "Check for updates: click the version number at the top, or in Settings \u2192 Project"
+  "version": "0.20.3",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.20.3.zip",
+  "sha256": "b2ff8b531c204000c62caaa9f8eb4e112c7a4307556ce921cc2c1349357f7338",
+  "notes": "Opening projects: visible progress, and reopening reuses the saved sync (seconds, not minutes)"
 }
