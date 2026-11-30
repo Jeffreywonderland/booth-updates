@@ -1,6 +1,6 @@
 {
-  "version": "0.20.3",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.20.3.zip",
-  "sha256": "b2ff8b531c204000c62caaa9f8eb4e112c7a4307556ce921cc2c1349357f7338",
-  "notes": "Opening projects: visible progress, and reopening reuses the saved sync (seconds, not minutes)"
+  "version": "0.21.0",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.21.0.zip",
+  "sha256": "5f8f4613fbd015645961e982f8681cc0b437fa4234223b08a27a6ff37cc5e692",
+  "notes": "Zoom speed curves; playback light; audio meters + compressors; ProRes-first export (HQ/4444/422) or both"
 }
