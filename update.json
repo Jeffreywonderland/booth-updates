@@ -1,6 +1,6 @@
 {
-  "version": "0.22.0",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.22.0.zip",
-  "sha256": "2b9c23a18916c4d2db6a42e6d2b6c3b31a4fd4da8a2b904b1d7544632b1d87f5",
-  "notes": "Sharper audio sync (6-part vote + sample-exact lock, drift fit across the whole file); shot labels stay inside their boxes; tidy zoom-move buttons; loading bar on the playback light"
+  "version": "0.23.0",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.23.0.zip",
+  "sha256": "e71c64cd0d6f7c73eac4b89d4fc229e4929b6de048a5e9a81c6010410cede342",
+  "notes": "New: 'Already synced (Syncaila)' option keeps every camera exactly where the XML puts it: no re-analysis, no drift changes"
 }
