@@ -1,6 +1,6 @@
 {
-  "version": "0.20.1",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.20.1.zip",
-  "sha256": "fd0ad65c16f005cb1ea8a8330d00399bd202c5e1c05012cbc3c055f0c48fc29a",
-  "notes": "Drag the clip's start/end brackets on the edit timeline to trim"
+  "version": "0.20.2",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.20.2.zip",
+  "sha256": "c1551e386bc8acbadd5a2ef44b8a8736fc3483e6ea26501f12a7e1602a70dedf",
+  "notes": "Check for updates: click the version number at the top, or in Settings \u2192 Project"
 }
