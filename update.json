@@ -1,6 +1,6 @@
 {
-  "version": "0.17.0",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.17.0.zip",
-  "sha256": "a02a3620803e6c63432ae2b356bbe5690409da18a7d9184abc1ab97a8aa34e73",
-  "notes": "Trim each camera recording."
+  "version": "0.18.0",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.18.0.zip",
+  "sha256": "57ddb787f65cbff06ba1c5d9881f9c540c1062c229c695eb41c4a026c8b679cc",
+  "notes": "Exported / To export lists; ProRes grading masters at full camera resolution"
 }
