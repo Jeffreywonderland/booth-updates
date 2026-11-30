@@ -1,6 +1,6 @@
 {
-  "version": "0.18.0",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.18.0.zip",
-  "sha256": "57ddb787f65cbff06ba1c5d9881f9c540c1062c229c695eb41c4a026c8b679cc",
-  "notes": "Exported / To export lists; ProRes grading masters at full camera resolution"
+  "version": "0.19.0",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.19.0.zip",
+  "sha256": "0b9e0ab48d0942d4a4fc44d1cb000f056105fd5965afd1c56603a81d4869a250",
+  "notes": "Sync & trim tab on the timeline: drag cameras to line up with the mixer, drag ends to trim"
 }
