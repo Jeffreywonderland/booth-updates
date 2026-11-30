@@ -1,6 +1,6 @@
 {
-  "version": "0.19.0",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.19.0.zip",
-  "sha256": "0b9e0ab48d0942d4a4fc44d1cb000f056105fd5965afd1c56603a81d4869a250",
-  "notes": "Sync & trim tab on the timeline: drag cameras to line up with the mixer, drag ends to trim"
+  "version": "0.20.0",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.20.0.zip",
+  "sha256": "306e0511e7909c09242869c9e6724c33a6d35f6ee9118eb22017a61bcfefebe1",
+  "notes": "I / O keys set any clip's (or the full set's) start and end at the playhead"
 }
