@@ -1,6 +1,6 @@
 {
-  "version": "0.24.0",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.24.0.zip",
-  "sha256": "93449553a8329d26a47f8b5dfe3c04e0d98d75899d9e773a37d305c8fd61b524",
-  "notes": "Pans (left/right/up/down) on any shot; new 'flow' style and 'Slow drift' moves modelled on the Club Space reference"
+  "version": "0.25.0",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.25.0.zip",
+  "sha256": "7e9a160895a91775d177396bd1cec01b51798167d7703a9eea2f2c09c0593e4a",
+  "notes": "Project manager (where each project lives, rename, duplicate, Trash, Show in Finder, exports folder); Esc closes windows; fixes: exported ticks lost on reload, shortcuts firing behind windows, same-name projects overwriting, wrong disk-space estimate"
 }
