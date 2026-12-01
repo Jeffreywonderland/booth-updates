@@ -1,6 +1,6 @@
 {
-  "version": "0.28.0",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.28.0.zip",
-  "sha256": "f52c654e3b01b04a6dd379a87de22cdc59d9f4a35164890e496a568619105679",
-  "notes": "Full / Smooth preview switch in the play bar (light 540p copies made on demand, exports always full quality)"
+  "version": "0.29.0",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.29.0.zip",
+  "sha256": "95c2f6c67d1bcfa7f2fb90cad0fe5cbe083a7ea55a4cb7e948d5dd8c15795c4d",
+  "notes": "ProRes 422 LT option; full live sets default to LT (about half the size of HQ); clip and set ProRes choices remembered separately"
 }
