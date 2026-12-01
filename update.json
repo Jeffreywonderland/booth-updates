@@ -1,6 +1,6 @@
 {
-  "version": "0.25.0",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.25.0.zip",
-  "sha256": "7e9a160895a91775d177396bd1cec01b51798167d7703a9eea2f2c09c0593e4a",
-  "notes": "Project manager (where each project lives, rename, duplicate, Trash, Show in Finder, exports folder); Esc closes windows; fixes: exported ticks lost on reload, shortcuts firing behind windows, same-name projects overwriting, wrong disk-space estimate"
+  "version": "0.26.0",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.26.0.zip",
+  "sha256": "00879244dc2c4bec50562a010e1741f22328ac68f99dbe0012970e1fb9d82419",
+  "notes": "Autopilot (overnight ProRes, resumes if interrupted, keeps the Mac awake); client presets with file naming; same-night teaser"
 }
