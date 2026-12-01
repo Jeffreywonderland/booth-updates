@@ -1,6 +1,6 @@
 {
-  "version": "0.27.0",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.27.0.zip",
-  "sha256": "cfc6c9a836431b37d2105ab818122c2de62c9fd3a792e4f3da9825380321129d",
-  "notes": "Autopilot can render the full live set (16:9 ProRes, 1080p or camera resolution) along with the clips"
+  "version": "0.28.0",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.28.0.zip",
+  "sha256": "f52c654e3b01b04a6dd379a87de22cdc59d9f4a35164890e496a568619105679",
+  "notes": "Full / Smooth preview switch in the play bar (light 540p copies made on demand, exports always full quality)"
 }
