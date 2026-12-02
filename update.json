@@ -1,6 +1,6 @@
 {
-  "version": "0.31.1",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.31.1.zip",
-  "sha256": "533530319a0648e8d00a3a578ccf8b536535924c3601f6181305183ca5207a74",
-  "notes": "Works fully offline: fonts now ship inside booth; friendly message when checking for updates without internet"
+  "version": "0.31.2",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.31.2.zip",
+  "sha256": "fcf360d66588a2254e358c306a520597e866fbe952ca18ce99f81f049340ed51",
+  "notes": "24-hour nights: fix out-of-memory crash (crowd moments), low-memory waveforms and sync for very long files, mixer playback copy for instant seeking, whole-run space check for Autopilot, projects listed right after analysis, helper processes stop when booth quits"
 }
