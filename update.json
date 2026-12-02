@@ -1,6 +1,6 @@
 {
-  "version": "0.31.0",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.31.0.zip",
-  "sha256": "1e221106068c7d514685c0bfcf187bafe6ad534f20e5fdfa58ac823c6ebe394d",
-  "notes": "Long nights (12h+): music read in 15-min pieces following each DJ's tempo, low memory; split mixer recordings joined; camera-clock check for sync; DJ lineup with per-DJ clips, {dj} naming, grouped clip list; Autopilot on an open project"
+  "version": "0.31.1",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.31.1.zip",
+  "sha256": "533530319a0648e8d00a3a578ccf8b536535924c3601f6181305183ca5207a74",
+  "notes": "Works fully offline: fonts now ship inside booth; friendly message when checking for updates without internet"
 }
