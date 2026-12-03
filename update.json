@@ -1,6 +1,6 @@
 {
-  "version": "0.31.3",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.31.3.zip",
-  "sha256": "82657e788749cec459a27b873faea11085aec58afca6c48b55bb5098922f370c",
-  "notes": "Export window fits the screen: Export button always visible at the bottom, the options scroll, fewer save-location buttons"
+  "version": "0.32.0",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.32.0.zip",
+  "sha256": "6c4e3cfb7423071ab481bda1740ea653693948cf6e74da414852e2a08a577b19",
+  "notes": "Multicam drops: camera count on every clip, 'Multicam only' filter (on by default), Autopilot and Teaser use only drops filmed by 2+ cameras; clearer update button"
 }
