@@ -1,6 +1,6 @@
 {
-  "version": "0.31.2",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.31.2.zip",
-  "sha256": "fcf360d66588a2254e358c306a520597e866fbe952ca18ce99f81f049340ed51",
-  "notes": "24-hour nights: fix out-of-memory crash (crowd moments), low-memory waveforms and sync for very long files, mixer playback copy for instant seeking, whole-run space check for Autopilot, projects listed right after analysis, helper processes stop when booth quits"
+  "version": "0.31.3",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.31.3.zip",
+  "sha256": "82657e788749cec459a27b873faea11085aec58afca6c48b55bb5098922f370c",
+  "notes": "Export window fits the screen: Export button always visible at the bottom, the options scroll, fewer save-location buttons"
 }
