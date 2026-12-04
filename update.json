@@ -1,6 +1,6 @@
 {
-  "version": "0.32.1",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.32.1.zip",
-  "sha256": "f01da5ac4220d7b1c494ba97d8ca7a797a3268a68a17257b6072c36eb57a34fe",
-  "notes": "Position controls: drag the picture to reframe a shot, left/right and up/down sliders near the top, Center, same for this camera or for all clips (remembered for new edits)"
+  "version": "0.33.0",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.33.0.zip",
+  "sha256": "074ff4a1618ecf782a330c4870d49e9ad6316ab9d8b7ffbc86d185d2ecea27b1",
+  "notes": "Full camera control (names, jobs, order, move files between cameras, how much each camera is used) and rotate any clip by any angle"
 }
