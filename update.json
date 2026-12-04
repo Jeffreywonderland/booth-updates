@@ -1,6 +1,6 @@
 {
-  "version": "0.32.0",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.32.0.zip",
-  "sha256": "6c4e3cfb7423071ab481bda1740ea653693948cf6e74da414852e2a08a577b19",
-  "notes": "Multicam drops: camera count on every clip, 'Multicam only' filter (on by default), Autopilot and Teaser use only drops filmed by 2+ cameras; clearer update button"
+  "version": "0.32.1",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.32.1.zip",
+  "sha256": "f01da5ac4220d7b1c494ba97d8ca7a797a3268a68a17257b6072c36eb57a34fe",
+  "notes": "Position controls: drag the picture to reframe a shot, left/right and up/down sliders near the top, Center, same for this camera or for all clips (remembered for new edits)"
 }
