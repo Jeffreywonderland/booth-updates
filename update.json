@@ -1,6 +1,6 @@
 {
-  "version": "0.33.0",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.33.0.zip",
-  "sha256": "074ff4a1618ecf782a330c4870d49e9ad6316ab9d8b7ffbc86d185d2ecea27b1",
-  "notes": "Full camera control (names, jobs, order, move files between cameras, how much each camera is used) and rotate any clip by any angle"
+  "version": "0.33.1",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.33.1.zip",
+  "sha256": "7a3a0a2d58c95d06edd6d3ebe7b8d5b4a8d1f7e0695238c2969c2d30a38ba1c7",
+  "notes": "Home button: back to your projects from anywhere, and back into the project you left"
 }
