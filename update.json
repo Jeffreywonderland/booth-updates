@@ -1,6 +1,6 @@
 {
-  "version": "0.34.1",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.34.1.zip",
-  "sha256": "b6a52b26ba93e1cab0105d4ae1dd0f54abc9cff48d7e5eadb882bd3d24eca45b",
-  "notes": "booth's own app icon: build the window helper against Apple's developer-tools Python where it really lives"
+  "version": "0.34.2",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.34.2.zip",
+  "sha256": "f83d01b59314a340b12cee5e7cdd190d0420efd51fc4efff5f18927e409f20c5",
+  "notes": "booth's own app icon: give Apple's compiler the macOS SDK so the window helper builds"
 }
