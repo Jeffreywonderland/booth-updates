@@ -1,6 +1,6 @@
 {
-  "version": "0.33.1",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.33.1.zip",
-  "sha256": "7a3a0a2d58c95d06edd6d3ebe7b8d5b4a8d1f7e0695238c2969c2d30a38ba1c7",
-  "notes": "Home button: back to your projects from anywhere, and back into the project you left"
+  "version": "0.33.2",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.33.2.zip",
+  "sha256": "484cd988b344bfe9c8fbb8a2004999421a3d1e429dbbb5eaaef463ed8cf34d10",
+  "notes": "Zooms and pans keep the same speed right up to the cut (no slow-down at the end)"
 }
