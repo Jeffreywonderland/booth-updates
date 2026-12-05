@@ -1,6 +1,6 @@
 {
-  "version": "0.33.2",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.33.2.zip",
-  "sha256": "484cd988b344bfe9c8fbb8a2004999421a3d1e429dbbb5eaaef463ed8cf34d10",
-  "notes": "Zooms and pans keep the same speed right up to the cut (no slow-down at the end)"
+  "version": "0.33.3",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.33.3.zip",
+  "sha256": "29934b1a3b32e08b3f2986a6a2e35269925246fbb8564e19d96aecc1130cb41b",
+  "notes": "Fix 'Load failed': booth's engine no longer shuts down while the window is hidden in Stage Manager, minimised or the Mac sleeps; the window restarts booth by itself if the engine ever stops"
 }
