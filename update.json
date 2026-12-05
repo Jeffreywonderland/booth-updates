@@ -1,6 +1,6 @@
 {
-  "version": "0.33.3",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.33.3.zip",
-  "sha256": "29934b1a3b32e08b3f2986a6a2e35269925246fbb8564e19d96aecc1130cb41b",
-  "notes": "Fix 'Load failed': booth's engine no longer shuts down while the window is hidden in Stage Manager, minimised or the Mac sleeps; the window restarts booth by itself if the engine ever stops"
+  "version": "0.33.4",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.33.4.zip",
+  "sha256": "ba9f3400c997f28e38a7fd4ed6ad0f57a9b0c19f06eab2a2d85be067a887e1f7",
+  "notes": "booth's window shows booth's own icon (Dock, Stage Manager, \u2318-Tab) instead of Python's"
 }
