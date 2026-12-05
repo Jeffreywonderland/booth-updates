@@ -1,6 +1,6 @@
 {
-  "version": "0.34.0",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.34.0.zip",
-  "sha256": "2bacdc71902b25ff6b6d7b4d6a4f87bbfa5f3f909f1558e63e61af01009770bb",
-  "notes": "Fix the music by hand: relabel sections (intro, groove, breakdown, build-up, drop), move section edges, move, add or remove drops; clips re-edit to match and it's kept with the project"
+  "version": "0.34.1",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.34.1.zip",
+  "sha256": "b6a52b26ba93e1cab0105d4ae1dd0f54abc9cff48d7e5eadb882bd3d24eca45b",
+  "notes": "booth's own app icon: build the window helper against Apple's developer-tools Python where it really lives"
 }
