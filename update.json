@@ -1,6 +1,6 @@
 {
-  "version": "0.33.4",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.33.4.zip",
-  "sha256": "ba9f3400c997f28e38a7fd4ed6ad0f57a9b0c19f06eab2a2d85be067a887e1f7",
-  "notes": "booth's window shows booth's own icon (Dock, Stage Manager, \u2318-Tab) instead of Python's"
+  "version": "0.34.0",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.34.0.zip",
+  "sha256": "2bacdc71902b25ff6b6d7b4d6a4f87bbfa5f3f909f1558e63e61af01009770bb",
+  "notes": "Fix the music by hand: relabel sections (intro, groove, breakdown, build-up, drop), move section edges, move, add or remove drops; clips re-edit to match and it's kept with the project"
 }
