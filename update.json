@@ -1,6 +1,6 @@
 {
-  "version": "0.35.0",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.35.0.zip",
-  "sha256": "75ef25de608256a2f2e868359ecc44331d6254cc6ecdf6383e61ad54b8d7a138",
-  "notes": "New home screen: pick up your last set in one click, three simple ways to start a new one, and your sets as picture cards"
+  "version": "0.35.1",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.35.1.zip",
+  "sha256": "fbba8cdc94453650d00ebe1373c02d84872b627a3a9e27617645024464a8b20f",
+  "notes": "Bug fixes: switching export format no longer re-ticks clips, plain-English error messages, rotate controls always ready, home card stays on your set, Esc closes menus"
 }
