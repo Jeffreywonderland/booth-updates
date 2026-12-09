@@ -1,6 +1,6 @@
 {
-  "version": "0.43.0",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.43.0.zip",
-  "sha256": "fb6ee5539d700573e54b7aa98fce807320014021649fc0b98d0f48883fddb7eb",
-  "notes": "Patch notes: hover the version button (top left, next to booth) to see what each update changed; When an update is ready, its notes show first, then your current version and earlier updates; Notes are kept for the last 40 updates"
+  "version": "0.43.1",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.43.1.zip",
+  "sha256": "bfb6cc552d2573d6c959066a99d8b88043f644da4a50929ebd424946828c121a",
+  "notes": "Hover the red \u201cUpdate \u2026 \u00b7 Restart\u201d button to read exactly what's in the update before you install it; After you check for updates and one is found, its patch notes pop up on their own for a few seconds"
 }

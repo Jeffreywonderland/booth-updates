@@ -1,5 +1,13 @@
 [
  {
+  "version": "0.43.1",
+  "date": "2026-12-09",
+  "notes": [
+   "Hover the red “Update … · Restart” button to read exactly what's in the update before you install it",
+   "After you check for updates and one is found, its patch notes pop up on their own for a few seconds"
+  ]
+ },
+ {
   "version": "0.43.0",
   "date": "2026-12-09",
   "notes": [
