@@ -1,6 +1,6 @@
 {
-  "version": "0.35.1",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.35.1.zip",
-  "sha256": "fbba8cdc94453650d00ebe1373c02d84872b627a3a9e27617645024464a8b20f",
-  "notes": "Bug fixes: switching export format no longer re-ticks clips, plain-English error messages, rotate controls always ready, home card stays on your set, Esc closes menus"
+  "version": "0.36.0",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.36.0.zip",
+  "sha256": "38b4f491e256ee93ad3c46780a34db4d796283ec67f836fa099590f3d817fcc8",
+  "notes": "booth by Jeffrey Wonderland, a Feedback button, and updates that keep working after the first one on new installs"
 }
