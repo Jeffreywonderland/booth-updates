@@ -1,5 +1,15 @@
 [
  {
+  "version": "0.44.0",
+  "date": "2026-12-09",
+  "notes": [
+   "Right-click menus: on a shot (switch camera, split, merge, delete, zoom move, copy/paste framing, rotate), on a clip (export just this one, duplicate, rename, format, delete, show in Finder) and on the picture",
+   "Every menu has Undo and Redo",
+   "Save a still frame as a full-quality JPEG (⇧S or right-click the picture)",
+   "Your own keyboard shortcuts: ⚙ Set settings → Shortcuts"
+  ]
+ },
+ {
   "version": "0.43.1",
   "date": "2026-12-09",
   "notes": [

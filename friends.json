@@ -1,6 +1,6 @@
 {
-  "version": "0.43.1",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.43.1.zip",
-  "sha256": "bfb6cc552d2573d6c959066a99d8b88043f644da4a50929ebd424946828c121a",
-  "notes": "Hover the red \u201cUpdate \u2026 \u00b7 Restart\u201d button to read exactly what's in the update before you install it; After you check for updates and one is found, its patch notes pop up on their own for a few seconds"
+  "version": "0.44.0",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.44.0.zip",
+  "sha256": "1279ab4aba0d132e8c42a9f0f4af04497cbae3f3ca1d2beaf5932d23c1f42f4b",
+  "notes": "Right-click menus: on a shot (switch camera, split, merge, delete, zoom move, copy/paste framing, rotate), on a clip (export just this one, duplicate, rename, format, delete, show in Finder) and on the picture; Every menu has Undo and Redo; Save a still frame as a full-quality JPEG (\u21e7S or right-click the picture); Your own keyboard shortcuts: \u2699 Set settings \u2192 Shortcuts"
 }
