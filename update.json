@@ -1,6 +1,6 @@
 {
-  "version": "0.42.1",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.42.1.zip",
-  "sha256": "e9df6541b230ec0cc07928520f862d6c050f529f4ee721bcb5bf45c168fc9550",
-  "notes": "Undo now covers Sync & trim, drift fixes, trims, music sections and drops, and camera changes"
+  "version": "0.42.2",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.42.2.zip",
+  "sha256": "da299f643dd3894ab089d96126ea31cdb7d277ec9bf8fb31c8715b87e246f96f",
+  "notes": "Undo: Social/YouTube switch, whole live-cut takes and smart reframe are one step each"
 }
