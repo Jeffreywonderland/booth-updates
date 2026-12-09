@@ -1,5 +1,14 @@
 [
  {
+  "version": "0.45.0",
+  "date": "2026-12-09",
+  "notes": [
+   "Opening booth now installs any new update first, so you always start on the newest version",
+   "Closing booth fetches a waiting update and gets it ready, so the next open is instant",
+   "Updates never interrupt an export that's running"
+  ]
+ },
+ {
   "version": "0.44.2",
   "date": "2026-12-09",
   "notes": [

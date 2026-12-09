@@ -1,6 +1,6 @@
 {
-  "version": "0.44.2",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.44.2.zip",
-  "sha256": "dddf685db0e944d6d53d4171e6902d60e83da11edc800f32977269706fd9ad1a",
-  "notes": "booth is now by Jeffrey Wonderland & Alves"
+  "version": "0.45.0",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.45.0.zip",
+  "sha256": "b2e063ad217053b108a7885dc6d15d619d50e2666b851890d06916e31084bcc7",
+  "notes": "Opening booth now installs any new update first, so you always start on the newest version; Closing booth fetches a waiting update and gets it ready, so the next open is instant; Updates never interrupt an export that's running"
 }
