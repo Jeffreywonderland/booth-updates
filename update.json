@@ -1,6 +1,6 @@
 {
-  "version": "0.42.2",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.42.2.zip",
-  "sha256": "da299f643dd3894ab089d96126ea31cdb7d277ec9bf8fb31c8715b87e246f96f",
-  "notes": "Undo: Social/YouTube switch, whole live-cut takes and smart reframe are one step each"
+  "version": "0.42.3",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.42.3.zip",
+  "sha256": "0695ee0a7d9423d70ed81654dd9a86de3a5afdb4fd3fdf8a1dbee359259a9aec",
+  "notes": "Undo: opening a camera's Picture settings no longer counts as an edit"
 }
