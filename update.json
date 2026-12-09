@@ -1,6 +1,6 @@
 {
-  "version": "0.39.1",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.39.1.zip",
-  "sha256": "df8c5efcc8ac25000a6c2d77b9fb1908bcdc4b790fe0de6b196db5347436f8a5",
-  "notes": "Friends now get every update at the same time, with no delay"
+  "version": "0.40.0",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.40.0.zip",
+  "sha256": "03b5e7f93f6c53e151386b361e8e342f361b333bf8355eb339fed51d22b4eb4a",
+  "notes": "Turn each camera's own sound on or off right from the editor (\ud83d\udd0a next to each camera)"
 }
