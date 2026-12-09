@@ -1,6 +1,6 @@
 {
-  "version": "0.41.1",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.41.1.zip",
-  "sha256": "ee340d592ee420dc4f031d2e9995512b5ed77fee8048cdf506f49d0a5c108f3f",
-  "notes": "Drag the Audio and Exports windows anywhere, and shrink the Audio window to a bar"
+  "version": "0.42.0",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.42.0.zip",
+  "sha256": "af7bab1ff7b07ee952b15a1b7a6025f2841f47b9566dc537943ca6b8c4107b34",
+  "notes": "Insta360 and other official LUTs now work in preview and export; ARRI, Fujifilm, Blackmagic and Canon Log conversions; remove files or cameras you don't want"
 }
