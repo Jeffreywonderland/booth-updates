@@ -1,0 +1,382 @@
+[
+ {
+  "version": "0.43.0",
+  "date": "2026-12-09",
+  "notes": [
+   "Patch notes: hover the version button (top left, next to booth) to see what each update changed",
+   "When an update is ready, its notes show first, then your current version and earlier updates",
+   "Notes are kept for the last 40 updates"
+  ]
+ },
+ {
+  "version": "0.42.4",
+  "date": "2026-12-09",
+  "notes": [
+   "Resize the Audio and Exports windows: drag the striped bottom-right corner",
+   "Waveform lanes grow when you make the Audio window taller",
+   "booth remembers each window's size; double-click its top bar to reset"
+  ]
+ },
+ {
+  "version": "0.42.3",
+  "date": "2026-12-09",
+  "notes": [
+   "Opening a camera's Picture settings no longer sneaks into your next ⌘Z"
+  ]
+ },
+ {
+  "version": "0.42.2",
+  "date": "2026-12-09",
+  "notes": [
+   "⌘Z: switching Social clips / YouTube set can now be undone",
+   "A whole live-cut take undoes in one ⌘Z",
+   "Smart reframe preview undoes in one ⌘Z",
+   "First press of Play no longer changes your undo history"
+  ]
+ },
+ {
+  "version": "0.42.1",
+  "date": "2026-12-09",
+  "notes": [
+   "⌘Z / ⇧⌘Z now undo and redo Sync & trim moves, drift fixes and trims",
+   "…and music section and drop changes",
+   "…and camera changes: renames, moving files, removing files"
+  ]
+ },
+ {
+  "version": "0.42.0",
+  "date": "2026-12-09",
+  "notes": [
+   "Insta360 I-Log and other official LUTs now show in the preview and exports (files ffmpeg couldn't read are cleaned up automatically)",
+   "booth finds LUTs in Desktop, Documents, Movies and Insta360 Studio, DJI, GoPro and Final Cut Pro folders",
+   "New built-in conversions: ARRI LogC3 and LogC4, Fujifilm F-Log and F-Log2, Blackmagic Film Gen 5, original Canon Log",
+   "Remove a video file or a whole camera so booth doesn't use it (Set settings → Cameras); bring it back any time"
+  ]
+ },
+ {
+  "version": "0.41.1",
+  "date": "2026-12-09",
+  "notes": [
+   "Drag the Audio and Exports windows anywhere by their top bar",
+   "Shrink the Audio window to just its bar with –"
+  ]
+ },
+ {
+  "version": "0.41.0",
+  "date": "2026-12-09",
+  "notes": [
+   "Zoom the Audio window waveforms from 2 minutes down to 50 ms (buttons, ⌘ + scroll or pinch)",
+   "Zoomed in, you see the real sound waves plus a line for every video frame",
+   "New −1 ms / +1 ms nudges"
+  ]
+ },
+ {
+  "version": "0.40.1",
+  "date": "2026-12-09",
+  "notes": [
+   "⌘Z undo and ⇧⌘Z redo work everywhere: sliders, sound toggles, settings and the timeline",
+   "booth's Edit menu now has Undo and Redo"
+  ]
+ },
+ {
+  "version": "0.40.0",
+  "date": "2026-12-09",
+  "notes": [
+   "Turn each camera's own sound on or off with the 🔊 next to its button",
+   "Several mics can be on at once; booth keeps the overall level even"
+  ]
+ },
+ {
+  "version": "0.39.1",
+  "date": "2026-12-09",
+  "notes": [
+   "Friends get every update at the same time as Jeffrey",
+   "Updates show up within seconds of release, and booth checks every 5 minutes"
+  ]
+ },
+ {
+  "version": "0.39.0",
+  "date": "2026-12-09",
+  "notes": [
+   "Open synced XMLs from Final Cut Pro (.fcpxml), Premiere, DaVinci Resolve and PluralEyes, not just Syncaila",
+   "Waveforms in the Audio window: drag a camera's wave to line it up with the mixer",
+   "The playhead keeps moving even if the mixer audio stalls"
+  ]
+ },
+ {
+  "version": "0.38.1",
+  "date": "2026-12-09",
+  "notes": [
+   "Custom .cube opens Finder straight away, file browser no longer hidden behind Settings, Insta360 I-Log option, LUTs found in Downloads"
+  ]
+ },
+ {
+  "version": "0.38.0",
+  "date": "2026-12-09",
+  "notes": [
+   "Drag and drop: drop an XML, camera videos or folders, mixer audio or a .booth project onto booth",
+   "drop a folder on the Export window to save there"
+  ]
+ },
+ {
+  "version": "0.37.0",
+  "date": "2026-12-09",
+  "notes": [
+   "Exports use about half the memory, and a guard keeps booth under 16 GB (or 70% of your Mac's memory)"
+  ]
+ },
+ {
+  "version": "0.36.0",
+  "date": "2026-12-09",
+  "notes": [
+   "booth by Jeffrey Wonderland, a Feedback button, and updates that keep working after the first one on new installs"
+  ]
+ },
+ {
+  "version": "0.35.1",
+  "date": "2026-12-06",
+  "notes": [
+   "Bug fixes: switching export format no longer re-ticks clips, plain-English error messages, rotate controls always ready, home card stays on your set, Esc closes menus"
+  ]
+ },
+ {
+  "version": "0.35.0",
+  "date": "2026-12-05",
+  "notes": [
+   "New home screen: pick up your last set in one click, three simple ways to start a new one, and your sets as picture cards"
+  ]
+ },
+ {
+  "version": "0.34.2",
+  "date": "2026-12-05",
+  "notes": [
+   "booth's own app icon: give Apple's compiler the macOS SDK so the window helper builds"
+  ]
+ },
+ {
+  "version": "0.34.1",
+  "date": "2026-12-05",
+  "notes": [
+   "booth's own app icon: build the window helper against Apple's developer-tools Python where it really lives"
+  ]
+ },
+ {
+  "version": "0.34.0",
+  "date": "2026-12-05",
+  "notes": [
+   "Fix the music by hand: relabel sections (intro, groove, breakdown, build-up, drop), move section edges, move, add or remove drops",
+   "clips re-edit to match and it's kept with the project"
+  ]
+ },
+ {
+  "version": "0.33.4",
+  "date": "2026-12-05",
+  "notes": [
+   "booth's window shows booth's own icon (Dock, Stage Manager, ⌘-Tab) instead of Python's"
+  ]
+ },
+ {
+  "version": "0.33.3",
+  "date": "2026-12-05",
+  "notes": [
+   "Fix 'Load failed': booth's engine no longer shuts down while the window is hidden in Stage Manager, minimised or the Mac sleeps",
+   "the window restarts booth by itself if the engine ever stops"
+  ]
+ },
+ {
+  "version": "0.33.2",
+  "date": "2026-12-05",
+  "notes": [
+   "Zooms and pans keep the same speed right up to the cut (no slow-down at the end)"
+  ]
+ },
+ {
+  "version": "0.33.1",
+  "date": "2026-12-05",
+  "notes": [
+   "Home button: back to your projects from anywhere, and back into the project you left"
+  ]
+ },
+ {
+  "version": "0.33.0",
+  "date": "2026-12-04",
+  "notes": [
+   "Full camera control (names, jobs, order, move files between cameras, how much each camera is used) and rotate any clip by any angle"
+  ]
+ },
+ {
+  "version": "0.32.1",
+  "date": "2026-12-04",
+  "notes": [
+   "Position controls: drag the picture to reframe a shot, left/right and up/down sliders near the top, Center, same for this camera or for all clips (remembered for new edits)"
+  ]
+ },
+ {
+  "version": "0.32.0",
+  "date": "2026-12-03",
+  "notes": [
+   "Multicam drops: camera count on every clip, 'Multicam only' filter (on by default), Autopilot and Teaser use only drops filmed by 2+ cameras",
+   "clearer update button"
+  ]
+ },
+ {
+  "version": "0.31.3",
+  "date": "2026-12-03",
+  "notes": [
+   "Export window fits the screen: Export button always visible at the bottom, the options scroll, fewer save-location buttons"
+  ]
+ },
+ {
+  "version": "0.31.2",
+  "date": "2026-12-02",
+  "notes": [
+   "24-hour nights: fix out-of-memory crash (crowd moments), low-memory waveforms and sync for very long files, mixer playback copy for instant seeking, whole-run space check for Autopilot, projects listed right after analysis, helper processes stop when booth quits"
+  ]
+ },
+ {
+  "version": "0.31.1",
+  "date": "2026-12-02",
+  "notes": [
+   "Works fully offline: fonts now ship inside booth",
+   "friendly message when checking for updates without internet"
+  ]
+ },
+ {
+  "version": "0.31.0",
+  "date": "2026-12-01",
+  "notes": [
+   "Long nights (12h+): music read in 15-min pieces following each DJ's tempo, low memory",
+   "split mixer recordings joined",
+   "camera-clock check for sync",
+   "DJ lineup with per-DJ clips, {dj} naming, grouped clip list",
+   "Autopilot on an open project"
+  ]
+ },
+ {
+  "version": "0.30.0",
+  "date": "2026-12-01",
+  "notes": [
+   "Export size: 1080p / 4K / camera pixels (ProRes) and 1080p / 4K (MP4)",
+   "camera rows can pick video files directly (Videos… / Folder…)"
+  ]
+ },
+ {
+  "version": "0.29.0",
+  "date": "2026-12-01",
+  "notes": [
+   "ProRes 422 LT option",
+   "full live sets default to LT (about half the size of HQ)",
+   "clip and set ProRes choices remembered separately"
+  ]
+ },
+ {
+  "version": "0.28.0",
+  "date": "2026-12-01",
+  "notes": [
+   "Full / Smooth preview switch in the play bar (light 540p copies made on demand, exports always full quality)"
+  ]
+ },
+ {
+  "version": "0.27.0",
+  "date": "2026-12-01",
+  "notes": [
+   "Autopilot can render the full live set (16:9 ProRes, 1080p or camera resolution) along with the clips"
+  ]
+ },
+ {
+  "version": "0.26.0",
+  "date": "2026-11-30",
+  "notes": [
+   "Autopilot (overnight ProRes, resumes if interrupted, keeps the Mac awake)",
+   "client presets with file naming",
+   "same-night teaser"
+  ]
+ },
+ {
+  "version": "0.25.0",
+  "date": "2026-11-30",
+  "notes": [
+   "Project manager (where each project lives, rename, duplicate, Trash, Show in Finder, exports folder)",
+   "Esc closes windows",
+   "fixes: exported ticks lost on reload, shortcuts firing behind windows, same-name projects overwriting, wrong disk-space estimate"
+  ]
+ },
+ {
+  "version": "0.24.0",
+  "date": "2026-11-29",
+  "notes": [
+   "Pans (left/right/up/down) on any shot",
+   "new 'flow' style and 'Slow drift' moves modelled on the Club Space reference"
+  ]
+ },
+ {
+  "version": "0.23.0",
+  "date": "2026-11-29",
+  "notes": [
+   "New: 'Already synced (Syncaila)' option keeps every camera exactly where the XML puts it: no re-analysis, no drift changes"
+  ]
+ },
+ {
+  "version": "0.22.0",
+  "date": "2026-11-29",
+  "notes": [
+   "Sharper audio sync (6-part vote + sample-exact lock, drift fit across the whole file)",
+   "shot labels stay inside their boxes",
+   "tidy zoom-move buttons",
+   "loading bar on the playback light"
+  ]
+ },
+ {
+  "version": "0.21.0",
+  "date": "2026-11-29",
+  "notes": [
+   "Zoom speed curves",
+   "playback light",
+   "audio meters + compressors",
+   "ProRes-first export (HQ/4444/422) or both"
+  ]
+ },
+ {
+  "version": "0.20.3",
+  "date": "2026-11-29",
+  "notes": [
+   "Opening projects: visible progress, and reopening reuses the saved sync (seconds, not minutes)"
+  ]
+ },
+ {
+  "version": "0.20.2",
+  "date": "2026-11-29",
+  "notes": [
+   "Check for updates: click the version number at the top, or in Settings → Project"
+  ]
+ },
+ {
+  "version": "0.20.1",
+  "date": "2026-11-29",
+  "notes": [
+   "Drag the clip's start/end brackets on the edit timeline to trim"
+  ]
+ },
+ {
+  "version": "0.20.0",
+  "date": "2026-11-29",
+  "notes": [
+   "I / O keys set any clip's (or the full set's) start and end at the playhead"
+  ]
+ },
+ {
+  "version": "0.19.0",
+  "date": "2026-11-29",
+  "notes": [
+   "Sync & trim tab on the timeline: drag cameras to line up with the mixer, drag ends to trim"
+  ]
+ },
+ {
+  "version": "0.18.0",
+  "date": "2026-11-29",
+  "notes": [
+   "Exported / To export lists",
+   "ProRes grading masters at full camera resolution"
+  ]
+ }
+]

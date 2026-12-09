@@ -1,6 +1,6 @@
 {
-  "version": "0.42.4",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.42.4.zip",
-  "sha256": "8e75b6970c5af7fbc814055f84bd48b5fa52ff34cbc43f7b7146addea0713976",
-  "notes": "Resize the Audio and Exports windows from their bottom-right corner; waveforms grow with the window"
+  "version": "0.43.0",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.43.0.zip",
+  "sha256": "fb6ee5539d700573e54b7aa98fce807320014021649fc0b98d0f48883fddb7eb",
+  "notes": "Patch notes: hover the version button (top left, next to booth) to see what each update changed; When an update is ready, its notes show first, then your current version and earlier updates; Notes are kept for the last 40 updates"
 }
