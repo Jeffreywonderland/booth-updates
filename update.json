@@ -1,6 +1,6 @@
 {
-  "version": "0.39.0",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.39.0.zip",
-  "sha256": "af9f33033454b07f5f585d76ac7e490b3a9e07f7c4b2b14e226ed4250d8b93a8",
-  "notes": "Final Cut Pro XML import (plus Premiere, Resolve, PluralEyes), waveforms in the Audio panel, playhead no longer freezes"
+  "version": "0.39.1",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.39.1.zip",
+  "sha256": "df8c5efcc8ac25000a6c2d77b9fb1908bcdc4b790fe0de6b196db5347436f8a5",
+  "notes": "Friends now get every update at the same time, with no delay"
 }
