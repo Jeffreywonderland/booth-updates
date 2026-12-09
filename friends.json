@@ -1,6 +1,6 @@
 {
-  "version": "0.40.1",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.40.1.zip",
-  "sha256": "f34521ea452caa4e0ec5688c3dabcc879c6b124a9595fc533e23c3306b708785",
-  "notes": "\u2318Z undo and \u21e7\u2318Z redo now work everywhere: sliders, sound toggles, settings and the timeline"
+  "version": "0.41.0",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.41.0.zip",
+  "sha256": "331c8ded9137e548b37cf298df78d8df2f0404dd3ba1b633fbd3baaa1753a60b",
+  "notes": "Zoom the Audio panel waveforms down to 50 ms with real waveform detail, plus 1 ms nudges"
 }
