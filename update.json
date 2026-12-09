@@ -1,6 +1,6 @@
 {
-  "version": "0.41.0",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.41.0.zip",
-  "sha256": "331c8ded9137e548b37cf298df78d8df2f0404dd3ba1b633fbd3baaa1753a60b",
-  "notes": "Zoom the Audio panel waveforms down to 50 ms with real waveform detail, plus 1 ms nudges"
+  "version": "0.41.1",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.41.1.zip",
+  "sha256": "ee340d592ee420dc4f031d2e9995512b5ed77fee8048cdf506f49d0a5c108f3f",
+  "notes": "Drag the Audio and Exports windows anywhere, and shrink the Audio window to a bar"
 }
