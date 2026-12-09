@@ -1,6 +1,6 @@
 {
-  "version": "0.38.0",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.38.0.zip",
-  "sha256": "96965b1913e9c2d3ea152d8f2bb99311f88b2f7d37680eef5a6bcfe833a8ea64",
-  "notes": "Drag and drop: drop an XML, camera videos or folders, mixer audio or a .booth project onto booth; drop a folder on the Export window to save there"
+  "version": "0.38.1",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.38.1.zip",
+  "sha256": "6eeaab7f260bcf413b80c4b49d17f956ebdb032156e37f37259c607f8e341164",
+  "notes": "Custom .cube opens Finder straight away, file browser no longer hidden behind Settings, Insta360 I-Log option, LUTs found in Downloads"
 }
