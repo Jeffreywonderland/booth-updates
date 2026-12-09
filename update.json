@@ -1,6 +1,6 @@
 {
-  "version": "0.36.0",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.36.0.zip",
-  "sha256": "38b4f491e256ee93ad3c46780a34db4d796283ec67f836fa099590f3d817fcc8",
-  "notes": "booth by Jeffrey Wonderland, a Feedback button, and updates that keep working after the first one on new installs"
+  "version": "0.37.0",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.37.0.zip",
+  "sha256": "c36e099a1abcce1be2e4e7e5760b206ac5ed23de1183c4a7a4d9b1b531a1f8d1",
+  "notes": "Exports use about half the memory, and a guard keeps booth under 16 GB (or 70% of your Mac's memory)"
 }
