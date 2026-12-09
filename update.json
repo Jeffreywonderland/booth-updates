@@ -1,6 +1,6 @@
 {
-  "version": "0.37.0",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.37.0.zip",
-  "sha256": "c36e099a1abcce1be2e4e7e5760b206ac5ed23de1183c4a7a4d9b1b531a1f8d1",
-  "notes": "Exports use about half the memory, and a guard keeps booth under 16 GB (or 70% of your Mac's memory)"
+  "version": "0.38.0",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.38.0.zip",
+  "sha256": "96965b1913e9c2d3ea152d8f2bb99311f88b2f7d37680eef5a6bcfe833a8ea64",
+  "notes": "Drag and drop: drop an XML, camera videos or folders, mixer audio or a .booth project onto booth; drop a folder on the Export window to save there"
 }
