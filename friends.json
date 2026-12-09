@@ -1,6 +1,6 @@
 {
-  "version": "0.44.0",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.44.0.zip",
-  "sha256": "1279ab4aba0d132e8c42a9f0f4af04497cbae3f3ca1d2beaf5932d23c1f42f4b",
-  "notes": "Right-click menus: on a shot (switch camera, split, merge, delete, zoom move, copy/paste framing, rotate), on a clip (export just this one, duplicate, rename, format, delete, show in Finder) and on the picture; Every menu has Undo and Redo; Save a still frame as a full-quality JPEG (\u21e7S or right-click the picture); Your own keyboard shortcuts: \u2699 Set settings \u2192 Shortcuts"
+  "version": "0.44.1",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.44.1.zip",
+  "sha256": "a8e71cc585cf723b1aadd449db691c659622371d08e882456a59773738b6c874",
+  "notes": "Easier install for friends: one line in Terminal downloads, installs and sets up booth; New installs no longer need Apple's developer tools or Homebrew: booth gets its own Python"
 }

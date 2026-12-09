@@ -1,5 +1,13 @@
 [
  {
+  "version": "0.44.1",
+  "date": "2026-12-09",
+  "notes": [
+   "Easier install for friends: one line in Terminal downloads, installs and sets up booth",
+   "New installs no longer need Apple's developer tools or Homebrew: booth gets its own Python"
+  ]
+ },
+ {
   "version": "0.44.0",
   "date": "2026-12-09",
   "notes": [
