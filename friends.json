@@ -1,6 +1,6 @@
 {
-  "version": "0.40.0",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.40.0.zip",
-  "sha256": "03b5e7f93f6c53e151386b361e8e342f361b333bf8355eb339fed51d22b4eb4a",
-  "notes": "Turn each camera's own sound on or off right from the editor (\ud83d\udd0a next to each camera)"
+  "version": "0.40.1",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.40.1.zip",
+  "sha256": "f34521ea452caa4e0ec5688c3dabcc879c6b124a9595fc533e23c3306b708785",
+  "notes": "\u2318Z undo and \u21e7\u2318Z redo now work everywhere: sliders, sound toggles, settings and the timeline"
 }
