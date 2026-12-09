@@ -1,12 +1,12 @@
 #!/bin/bash
-# booth by Jeffrey Wonderland: one-line installer for macOS.
+# booth by Jeffrey Wonderland & Alves: one-line installer for macOS.
 #   curl -fsSL https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/install.sh | bash
 # Downloads booth, puts it in Applications, sets it up (FFmpeg, Python, libraries) and opens it.
 set -e
 BASE="https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/download"
 bold() { printf '\033[1m%s\033[0m\n' "$1"; }
 echo
-bold "booth by Jeffrey Wonderland — installing"
+bold "booth by Jeffrey Wonderland & Alves — installing"
 [ "$(uname)" = "Darwin" ] || { echo "booth runs on a Mac."; exit 1; }
 
 DEST="/Applications"
