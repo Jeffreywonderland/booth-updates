@@ -1,6 +1,6 @@
 {
-  "version": "0.36.0",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/friends/booth-code-0.36.0.zip",
-  "sha256": "38b4f491e256ee93ad3c46780a34db4d796283ec67f836fa099590f3d817fcc8",
-  "notes": "booth by Jeffrey Wonderland, a Feedback button, and updates that keep working after the first one on new installs"
+  "version": "0.38.1",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/friends/booth-code-0.38.1.zip",
+  "sha256": "6eeaab7f260bcf413b80c4b49d17f956ebdb032156e37f37259c607f8e341164",
+  "notes": "Custom .cube opens Finder straight away, file browser no longer hidden behind Settings, Insta360 I-Log option, LUTs found in Downloads"
 }
