@@ -1,5 +1,16 @@
 [
  {
+  "version": "0.48.0",
+  "date": "2026-12-10",
+  "notes": [
+   "Exports tell you when they're done: a Mac notification with a sound, even when booth is in the background (turn it off in Set settings → Project)",
+   "Time left on every export while it renders, and how long it took when done",
+   "Every finished file is listed in Exports with Play and Show in Finder",
+   "The tour closes as soon as you click anywhere else",
+   "New Appearance button icons"
+  ]
+ },
+ {
   "version": "0.47.0",
   "date": "2026-12-09",
   "notes": [
