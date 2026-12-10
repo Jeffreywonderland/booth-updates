@@ -1,0 +1,55 @@
+# Builds the complete booth.app for Apple Silicon (M1 and later) and publishes it in the "mac-app" release,
+# where the installer and the download button get it. Apple Silicon comes first:
+# - it has its own queue: a new build waits its turn instead of cancelling one that is waiting for a Mac;
+# - it runs after every booth update, so the download always matches the newest booth;
+# - every two hours it checks whether the download is behind (GitHub sometimes has no Apple Silicon
+#   machine free for hours) and builds only if it is.
+name: Build booth for Mac (Apple Silicon)
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["build/**", ".github/workflows/build-mac-arm.yml", "friends.json"]
+  schedule:
+    - cron: "17 */2 * * *"
+permissions:
+  contents: write
+concurrency:
+  group: build-mac-arm64
+  cancel-in-progress: false
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    outputs:
+      need: ${{ steps.v.outputs.need }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: v
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          want=$(python3 -c "import json;print(json.load(open('friends.json'))['version'])")
+          have=$(gh release download mac-app -p booth-mac-arm64.version -O - 2>/dev/null || echo none)
+          echo "newest booth: $want · Apple Silicon download: $have"
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$want" = "$have" ]; then echo "need=no" >> "$GITHUB_OUTPUT"; else echo "need=yes" >> "$GITHUB_OUTPUT"; fi
+  build:
+    needs: check
+    if: needs.check.outputs.need == 'yes'
+    runs-on: macos-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build booth.app for Apple Silicon
+        run: ARCH=arm64 bash build/build_app.sh
+      - name: Publish the start-up test log (also when the build fails)
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view mac-app >/dev/null 2>&1 || gh release create mac-app --title "booth for Mac (complete app)" --notes "The complete booth app." --latest
+          [ -f dist/startup-log-arm64.txt ] && gh release upload mac-app dist/startup-log-arm64.txt --clobber || true
+      - name: Publish to the mac-app release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release upload mac-app dist/booth-mac-arm64.zip dist/booth-mac-arm64.zip.sha256 dist/booth-mac-arm64.version --clobber

@@ -1,6 +1,6 @@
-# Builds the complete booth.app (Python, libraries and FFmpeg inside) on GitHub's Mac machines and publishes
-# it as the "mac-app" release, where the installer downloads it.
-name: Build booth for Mac
+# Builds the complete booth.app for Intel Macs (Python, libraries and FFmpeg inside) and publishes it in the
+# "mac-app" release, where the installer downloads it. Apple Silicon has its own workflow: build-mac-arm.yml.
+name: Build booth for Mac (Intel)
 on:
   workflow_dispatch:
   push:
@@ -9,7 +9,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: build-mac
+  group: build-mac-intel
   cancel-in-progress: true
 jobs:
   build:
@@ -17,7 +17,6 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { os: macos-latest, arch: arm64 }
           - { os: macos-15-intel, arch: x86_64 }
     runs-on: ${{ matrix.os }}
     timeout-minutes: 45
@@ -38,4 +37,4 @@ jobs:
         run: |
           gh release view mac-app >/dev/null 2>&1 || gh release create mac-app --title "booth for Mac (complete app)" \
             --notes "The complete booth app: its own Python, libraries and FFmpeg inside. Installed by install.sh." --latest
-          gh release upload mac-app dist/booth-mac-${{ matrix.arch }}.zip dist/booth-mac-${{ matrix.arch }}.zip.sha256 --clobber
+          gh release upload mac-app dist/booth-mac-${{ matrix.arch }}.zip dist/booth-mac-${{ matrix.arch }}.zip.sha256 dist/booth-mac-${{ matrix.arch }}.version --clobber
