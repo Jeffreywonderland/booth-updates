@@ -1,5 +1,16 @@
 [
  {
+  "version": "0.51.0",
+  "date": "2026-12-10",
+  "notes": [
+   "Mac menus: File (New Set ⌘N, Open ⌘O, Open Recent, Export ⌘E, Earlier Versions), View (Social Clips ⌘1, YouTube Set ⌘2, Appearance) and Help (Shortcuts, Tour, What's New, Send Feedback)",
+   "A proper About booth window with credits",
+   "Faster syncing: booth reads several cameras at once and remembers each file's sound. In our 12-hour test the first sync took less than half the time, and later re-syncs of the same footage are about 4x faster",
+   "Tidier right panel: Clip, Auto-edit, Selected shot, Look and Text fold away and show a one-line summary (booth remembers which you keep open)",
+   "Cleaner left panel buttons, and small layout fixes in Set settings"
+  ]
+ },
+ {
   "version": "0.50.0",
   "date": "2026-12-10",
   "notes": [
@@ -480,13 +491,6 @@
   "date": "2026-11-29",
   "notes": [
    "Drag the clip's start/end brackets on the edit timeline to trim"
-  ]
- },
- {
-  "version": "0.20.0",
-  "date": "2026-11-29",
-  "notes": [
-   "I / O keys set any clip's (or the full set's) start and end at the playhead"
   ]
  }
 ]

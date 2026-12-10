@@ -1,6 +1,6 @@
 {
-  "version": "0.50.0",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.50.0.zip",
-  "sha256": "3a3d6483e833d156528e356d32debb01dc55042f431796d6106380dbe86a4ba4",
-  "notes": "Earlier versions: booth now keeps backup copies of every project on this Mac, about every 10 minutes while you edit, plus how it was when you opened it; Restore one from Set settings \u2192 Project \u2192 Earlier versions, or from a set's \u22ef menu on the home screen; What you have now is kept as a version before restoring, so you can always switch back; Old copies thin out by themselves (all of the last 2 hours, then hourly, then daily for 2 months), and renamed projects keep their versions"
+  "version": "0.51.0",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.51.0.zip",
+  "sha256": "53c8d29335ca23995a47ab7482efafe4c0ca19aac531a4c1ae135186d3048c2b",
+  "notes": "Mac menus: File (New Set \u2318N, Open \u2318O, Open Recent, Export \u2318E, Earlier Versions), View (Social Clips \u23181, YouTube Set \u23182, Appearance) and Help (Shortcuts, Tour, What's New, Send Feedback); A proper About booth window with credits; Faster syncing: booth reads several cameras at once and remembers each file's sound. In our 12-hour test the first sync took less than half the time, and later re-syncs of the same footage are about 4x faster; Tidier right panel: Clip, Auto-edit, Selected shot, Look and Text fold away and show a one-line summary (booth remembers which you keep open); Cleaner left panel buttons, and small layout fixes in Set settings"
 }
