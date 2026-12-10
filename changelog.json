@@ -1,5 +1,14 @@
 [
  {
+  "version": "0.52.0",
+  "date": "2026-12-10",
+  "notes": [
+   "Safe zones: a new button under the preview shows where TikTok, Reels and Shorts put their buttons and captions on 9:16 clips (click to switch app; preview only, never exported)",
+   "Smart reframe follows the DJ better: it ignores camera shake and strobe flashes, counts ceiling lights and the crowd in front for less, and glides calmly instead of lagging (in our club tests the DJ stays in frame more often and much closer to the centre)",
+   "Export notifications now come from booth itself, with booth's icon (and the Dock icon bounces once)"
+  ]
+ },
+ {
   "version": "0.51.0",
   "date": "2026-12-10",
   "notes": [
@@ -484,13 +493,6 @@
   "date": "2026-11-29",
   "notes": [
    "Check for updates: click the version number at the top, or in Settings → Project"
-  ]
- },
- {
-  "version": "0.20.1",
-  "date": "2026-11-29",
-  "notes": [
-   "Drag the clip's start/end brackets on the edit timeline to trim"
   ]
  }
 ]
