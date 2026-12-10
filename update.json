@@ -1,6 +1,6 @@
 {
-  "version": "0.45.0",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.45.0.zip",
-  "sha256": "b2e063ad217053b108a7885dc6d15d619d50e2666b851890d06916e31084bcc7",
-  "notes": "Opening booth now installs any new update first, so you always start on the newest version; Closing booth fetches a waiting update and gets it ready, so the next open is instant; Updates never interrupt an export that's running"
+  "version": "0.46.0",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.46.0.zip",
+  "sha256": "fde33e2caba0d185e211aa84c6d68188188bd2f8ef34381c0b5c93e4493f2908",
+  "notes": "Tandem sync engine (by Alves) built in: when booth syncs cameras itself, Tandem checks every file by sound as a second opinion; A file only counts as synced when Tandem is sure (confidence 6+) and both engines agree; anything else is set aside as not synced, never placed on a guess (bring it back from Cameras \u2192 Not used); Short files take Tandem's position (accurate to about 0.1 ms); long files keep booth's drift-corrected placement; New \u2713 Check sync button (Sync & trim, and Set settings \u2192 Sync) checks any set, including Syncaila / Premiere / Final Cut XMLs, and can move a file to where Tandem hears it"
 }

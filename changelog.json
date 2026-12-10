@@ -1,5 +1,15 @@
 [
  {
+  "version": "0.46.0",
+  "date": "2026-12-09",
+  "notes": [
+   "Tandem sync engine (by Alves) built in: when booth syncs cameras itself, Tandem checks every file by sound as a second opinion",
+   "A file only counts as synced when Tandem is sure (confidence 6+) and both engines agree; anything else is set aside as not synced, never placed on a guess (bring it back from Cameras → Not used)",
+   "Short files take Tandem's position (accurate to about 0.1 ms); long files keep booth's drift-corrected placement",
+   "New ✓ Check sync button (Sync & trim, and Set settings → Sync) checks any set, including Syncaila / Premiere / Final Cut XMLs, and can move a file to where Tandem hears it"
+  ]
+ },
+ {
   "version": "0.45.0",
   "date": "2026-12-09",
   "notes": [
