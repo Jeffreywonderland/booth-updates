@@ -1,5 +1,16 @@
 [
  {
+  "version": "0.49.0",
+  "date": "2026-12-10",
+  "notes": [
+   "Missing footage? When you open a set, booth checks every camera file and the mixer recording first. If any are missing it tells you which cameras, and the drive name if it's unplugged",
+   "Find them in a folder: pick where the footage is now (a gig folder or a whole drive). booth finds every missing file inside it and remembers the new place",
+   "Your sync fixes, trims and camera layouts follow the files, and booth reuses the saved sync instead of re-reading the cameras",
+   "Drives that come back under a new name (T7 → T7 1) are fixed automatically",
+   "Works for camera sets and for Syncaila, Premiere, Resolve and Final Cut XMLs"
+  ]
+ },
+ {
   "version": "0.48.0",
   "date": "2026-12-10",
   "notes": [
@@ -473,14 +484,6 @@
   "date": "2026-11-29",
   "notes": [
    "Sync & trim tab on the timeline: drag cameras to line up with the mixer, drag ends to trim"
-  ]
- },
- {
-  "version": "0.18.0",
-  "date": "2026-11-29",
-  "notes": [
-   "Exported / To export lists",
-   "ProRes grading masters at full camera resolution"
   ]
  }
 ]
