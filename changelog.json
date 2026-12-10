@@ -1,5 +1,13 @@
 [
  {
+  "version": "0.46.1",
+  "date": "2026-12-09",
+  "notes": [
+   "Groundwork for the complete booth app (its own Python, libraries and FFmpeg inside)",
+   "booth's own window no longer hands over to Chrome inside the complete app; it explains what went wrong instead"
+  ]
+ },
+ {
   "version": "0.46.0",
   "date": "2026-12-09",
   "notes": [

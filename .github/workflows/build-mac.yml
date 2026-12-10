@@ -1,0 +1,33 @@
+# Builds the complete booth.app (Python, libraries and FFmpeg inside) on GitHub's Mac machines and publishes
+# it as the "mac-app" release, where the installer downloads it.
+name: Build booth for Mac
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["build/**", ".github/workflows/build-mac.yml"]
+permissions:
+  contents: write
+concurrency:
+  group: build-mac
+  cancel-in-progress: true
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { os: macos-14, arch: arm64 }
+          - { os: macos-13, arch: x86_64 }
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build booth.app
+        run: ARCH=${{ matrix.arch }} bash build/build_app.sh
+      - name: Publish to the mac-app release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view mac-app >/dev/null 2>&1 || gh release create mac-app --title "booth for Mac (complete app)" \
+            --notes "The complete booth app: its own Python, libraries and FFmpeg inside. Installed by install.sh." --latest
+          gh release upload mac-app dist/booth-mac-${{ matrix.arch }}.zip dist/booth-mac-${{ matrix.arch }}.zip.sha256 --clobber
