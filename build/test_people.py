@@ -47,8 +47,21 @@ def main():
     except Exception as e:  # noqa: BLE001
         say("tracking test skipped: couldn't download the test photo:", e)
         return
+    pr = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "stream=width,height,codec_name", "-of", "csv=p=0", img],
+                        capture_output=True, text=True)
+    say("test photo:", os.path.getsize(img), "bytes,", (pr.stdout or pr.stderr).strip())
     people = sm.detect_people([img])[0]
-    say("people in the photo:", len(people), [tuple(round(v, 2) for v in p) for p in people[:8]])
+    say("people in the photo:", len(people), [tuple(round(v, 2) for v in p) for p in people[:8]],
+        "| error:", sm.LAST.get("vision_error"), "| processor only:", sm.CPU_ONLY[0])
+    try:                                    # a second opinion: faces
+        import Vision
+        from Foundation import NSURL
+        fr = Vision.VNDetectFaceRectanglesRequest.alloc().init()
+        h = Vision.VNImageRequestHandler.alloc().initWithURL_options_(NSURL.fileURLWithPath_(img), {})
+        r = h.performRequests_error_([fr], None)
+        say("faces in the photo:", len(fr.results() or []), "| ok:", r)
+    except Exception as e:  # noqa: BLE001
+        say("face check failed:", e)
     if not people:
         say("tracking test skipped: nobody found in the photo")
         return

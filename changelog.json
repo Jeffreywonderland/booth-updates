@@ -1,5 +1,12 @@
 [
  {
+  "version": "0.53.1",
+  "date": "2026-12-10",
+  "notes": [
+   "Smart reframe: person detection also works on Macs without a graphics chip to spare (it falls back to the processor)"
+  ]
+ },
+ {
   "version": "0.53.0",
   "date": "2026-12-10",
   "notes": [
@@ -487,13 +494,6 @@
    "playback light",
    "audio meters + compressors",
    "ProRes-first export (HQ/4444/422) or both"
-  ]
- },
- {
-  "version": "0.20.3",
-  "date": "2026-11-29",
-  "notes": [
-   "Opening projects: visible progress, and reopening reuses the saved sync (seconds, not minutes)"
   ]
  }
 ]

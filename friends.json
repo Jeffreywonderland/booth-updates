@@ -1,6 +1,6 @@
 {
-  "version": "0.53.0",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.53.0.zip",
-  "sha256": "80aa44a5cf1107e9c4c45c4247926b9f404e3a74d95a425c4c19a1a13686c89f",
-  "notes": "Smart reframe now recognises people: on a Mac, booth uses Apple's own person detection to find the DJ and follow them, and falls back to following the motion when it can't see anyone; Text and logos on 9:16 clips now sit inside the TikTok, Reels and Shorts safe zone (above the captions, clear of the buttons), in the preview and in exports"
+  "version": "0.53.1",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.53.1.zip",
+  "sha256": "accab6f4a4115306f4eba20a2683ec53b9f610e69958b86f1942a912a5ebee15",
+  "notes": "Smart reframe: person detection also works on Macs without a graphics chip to spare (it falls back to the processor)"
 }
