@@ -1,5 +1,16 @@
 [
  {
+  "version": "0.56.0",
+  "date": "2026-12-10",
+  "notes": [
+   "Watch: a ▶ Watch button (W) in Edit and a ▶ on every Export card renders the clip as it will export, small and fast, and plays it smoothly with no stutter. Kept until you change the clip",
+   "Approve straight from the player",
+   "Fixed: camera files like C0032.MP4 showing greyed out when picking individual videos (Videos… button)",
+   "The folder picker's button now says Use This Folder",
+   "The memory meter checks less often, so it never competes with playback"
+  ]
+ },
+ {
   "version": "0.55.0",
   "date": "2026-12-10",
   "notes": [
@@ -488,14 +499,6 @@
    "Project manager (where each project lives, rename, duplicate, Trash, Show in Finder, exports folder)",
    "Esc closes windows",
    "fixes: exported ticks lost on reload, shortcuts firing behind windows, same-name projects overwriting, wrong disk-space estimate"
-  ]
- },
- {
-  "version": "0.24.0",
-  "date": "2026-11-29",
-  "notes": [
-   "Pans (left/right/up/down) on any shot",
-   "new 'flow' style and 'Slow drift' moves modelled on the Club Space reference"
   ]
  }
 ]

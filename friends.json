@@ -1,6 +1,6 @@
 {
-  "version": "0.55.0",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.55.0.zip",
-  "sha256": "42107b401d5501b0f42fa7127d795a3773e38178c693077a86bbc25625c16170",
-  "notes": "Live memory meter in the top bar: how much of your Mac's memory is in use (green, yellow when it's tight, red when it's critical); Click it for details: booth's own share, compressed memory, swap, memory pressure, free disk space on your Mac and the footage drive; Playback check: press Play and booth measures dropped frames and stutters, then tells you what would help, with a one-click switch to light preview copies (saved on the footage drive when your Mac is full)"
+  "version": "0.56.0",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.56.0.zip",
+  "sha256": "cf99d8fc985ca71ddd4f0fa6faa21b1255d667dfe2dbe7a4b6824b9b5e8191e1",
+  "notes": "Watch: a \u25b6 Watch button (W) in Edit and a \u25b6 on every Export card renders the clip as it will export, small and fast, and plays it smoothly with no stutter. Kept until you change the clip; Approve straight from the player; Fixed: camera files like C0032.MP4 showing greyed out when picking individual videos (Videos\u2026 button); The folder picker's button now says Use This Folder; The memory meter checks less often, so it never competes with playback"
 }
