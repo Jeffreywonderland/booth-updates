@@ -1,6 +1,6 @@
 #!/bin/bash
 # Build the complete booth.app (its own Python, libraries and FFmpeg inside) on a Mac. Run by GitHub Actions (rebuilt for 0.46.4).
-#   ARCH=arm64|x86_64 build/build_app.sh
+#   ARCH=arm64|x86_64 build/build_app.sh   (rebuild 2)
 set -euo pipefail
 ARCH="${ARCH:-$(uname -m)}"
 if [ "$ARCH" = "arm64" ]; then TRIPLE="aarch64-apple-darwin"; FF="arm64/1795207104_9.1"; MINOS="12.0";
