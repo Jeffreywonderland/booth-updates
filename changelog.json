@@ -1,5 +1,12 @@
 [
  {
+  "version": "0.46.4",
+  "date": "2026-12-09",
+  "notes": [
+   "Complete app: fixes booth's engine not starting after installing"
+  ]
+ },
+ {
   "version": "0.46.3",
   "date": "2026-12-09",
   "notes": [

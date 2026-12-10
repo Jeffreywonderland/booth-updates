@@ -1,6 +1,6 @@
 {
-  "version": "0.46.3",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.46.3.zip",
-  "sha256": "0b1a1413b38cb9ea6bed4a0e0364841273b40d9d62954ef0a20dbc65e7a11f52",
-  "notes": "Complete app: gives booth more time to start the very first time after installing"
+  "version": "0.46.4",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.46.4.zip",
+  "sha256": "1dbad806f7e07a9d21065091e884231ed73e96eb9f5bd722bc97a59f76721b51",
+  "notes": "Complete app: fixes booth's engine not starting after installing"
 }
