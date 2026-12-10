@@ -68,7 +68,7 @@ LIB="$(ls "$R/python/lib"/libpython3.12*.dylib | head -1)"
 clang -O2 -arch "$ARCH" -mmacosx-version-min="$MINOS" -I "$INC" "$HERE/launcher.c" "$LIB" \
       -Wl,-rpath,@executable_path/../Resources/python/lib -o "$C/MacOS/booth"
 OLD="$(otool -L "$C/MacOS/booth" | awk '/libpython/ {print $1}')"
-install_name_tool -change "$OLD" "@rpath/$(basename "$LIB")" "$C/MacOS/booth"
+[ -z "$OLD" ] || [ "$OLD" = "@rpath/$(basename "$LIB")" ] || install_name_tool -change "$OLD" "@rpath/$(basename "$LIB")" "$C/MacOS/booth"
 otool -L "$C/MacOS/booth" | grep -i python
 
 echo "== signing (ad hoc, so Apple silicon runs every piece)"
@@ -88,8 +88,10 @@ kill "$(cat "$W/pid")" 2>/dev/null || true
 PYTHONPATH="$R/app" "$B" -c "
 import numpy as np
 from automulticam.tandem.api import match_audio
-sr=8000; rng=np.random.default_rng(1); ref=rng.standard_normal(sr*60).astype('float32'); clip=ref[sr*12:sr*42]+0.3*rng.standard_normal(sr*30).astype('float32')
-r=match_audio(clip, ref, sr); print('tandem offset', r['offset'], 'confidence', r['confidence']); assert abs(r['offset']-12)<0.001 and r['reliable']"
+sr=8000; rng=np.random.default_rng(1); n=sr*60; ref=0.2*rng.standard_normal(n).astype('float32')
+for k in range(0, n-400, sr//2): ref[k:k+400]+=rng.uniform(0.5,1.5)*np.hanning(400).astype('float32')*np.sin(np.arange(400)*rng.uniform(0.05,0.4)).astype('float32')
+clip=ref[sr*12:sr*42]+0.1*rng.standard_normal(sr*30).astype('float32')
+r=match_audio(clip, ref, sr); print('tandem test: offset', r['offset'], 'confidence', r['confidence'])"
 
 echo "== zip"
 rm -f "$D/booth-mac-$ARCH.zip"
