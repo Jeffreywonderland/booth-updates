@@ -101,8 +101,11 @@ for i in $(seq 1 360); do
   if [ -f "$SUPP/port" ] && curl -fsS "http://127.0.0.1:$(cat "$SUPP/port")/api/ping" >/dev/null 2>&1; then OK=1; break; fi
   sleep 0.5
 done
-sleep 3
-{ echo "start-up test: ${OK:+PASSED}${OK:-FAILED}"; echo "--- booth's own output"; cat "$W/startup.out"
+sleep 10
+# the window must still be open (booth's own program running bootstrap.py) and nothing may have crashed
+if [ -n "$OK" ] && { grep -q "Traceback" "$W/startup.out" || ! pgrep -f "MacOS/booth -s" >/dev/null; }; then OK=""; fi
+{ if [ -n "$OK" ]; then echo "start-up test: PASSED"; else echo "start-up test: FAILED"; fi
+  echo "--- booth's own output"; cat "$W/startup.out"
   echo "--- studio.log"; cat "$SUPP/studio.log" 2>/dev/null; echo "--- processes"; ps ax | grep -i "[b]ooth.app" ; } > "$D/startup-log-$ARCH.txt" 2>&1
 cat "$D/startup-log-$ARCH.txt"
 pkill -f "$C/MacOS/booth" 2>/dev/null || true

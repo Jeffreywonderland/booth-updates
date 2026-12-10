@@ -1,5 +1,13 @@
 [
  {
+  "version": "0.46.5",
+  "date": "2026-12-09",
+  "notes": [
+   "Fixes booth's window not opening (it crashed on newer versions of its Mac window library)",
+   "The complete app is now tested by opening it exactly like a double-click before every release"
+  ]
+ },
+ {
   "version": "0.46.4",
   "date": "2026-12-09",
   "notes": [

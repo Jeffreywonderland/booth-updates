@@ -1,6 +1,6 @@
 {
-  "version": "0.46.4",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.46.4.zip",
-  "sha256": "1dbad806f7e07a9d21065091e884231ed73e96eb9f5bd722bc97a59f76721b51",
-  "notes": "Complete app: fixes booth's engine not starting after installing"
+  "version": "0.46.5",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.46.5.zip",
+  "sha256": "66559ced4f51d1d51493c8c0c7b9963c07b01b80e8b0efa6cd3e7571d595ca25",
+  "notes": "Fixes booth's window not opening (it crashed on newer versions of its Mac window library); The complete app is now tested by opening it exactly like a double-click before every release"
 }
