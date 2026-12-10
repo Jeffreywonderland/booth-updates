@@ -13,7 +13,9 @@ import sys
 import tempfile
 import urllib.request
 
-PHOTO = "https://commons.wikimedia.org/wiki/Special:FilePath/Bob_Beaman_Nightclub_Munich_1.jpg?width=2400"
+PHOTOS = ["Bob_Beaman_Nightclub_Munich_1.jpg", "Chab_At_Continental_Dj_Club_(Mexico_City)_2007.JPG",
+          "Shermanology_Performing.jpg", "DJ_Deadly_Buda_performing.jpg"]
+URL = "https://commons.wikimedia.org/wiki/Special:FilePath/{}?width=2400"
 out = []
 
 
@@ -39,31 +41,28 @@ def main():
         raise SystemExit("the Vision copy shipped with updates doesn't load")
 
     d = tempfile.mkdtemp(prefix="people-")
-    img = os.path.join(d, "club.jpg")
-    try:
-        req = urllib.request.Request(PHOTO, headers={"User-Agent": "booth-build-test/1.0 (github actions)"})
-        with urllib.request.urlopen(req, timeout=60) as resp, open(img, "wb") as f:
-            f.write(resp.read())
-    except Exception as e:  # noqa: BLE001
-        say("tracking test skipped: couldn't download the test photo:", e)
-        return
-    pr = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "stream=width,height,codec_name", "-of", "csv=p=0", img],
-                        capture_output=True, text=True)
-    say("test photo:", os.path.getsize(img), "bytes,", (pr.stdout or pr.stderr).strip())
-    people = sm.detect_people([img])[0]
-    say("people in the photo:", len(people), [tuple(round(v, 2) for v in p) for p in people[:8]],
-        "| error:", sm.LAST.get("vision_error"), "| processor only:", sm.CPU_ONLY[0])
-    try:                                    # a second opinion: faces
-        import Vision
-        from Foundation import NSURL
+    import Vision
+    from Foundation import NSURL
+    img, people = None, []
+    for k, name in enumerate(PHOTOS):        # the first photo where Apple's detector sees people
+        path = os.path.join(d, f"photo{k}.jpg")
+        try:
+            req = urllib.request.Request(URL.format(name), headers={"User-Agent": "booth-build-test/1.0 (github actions)"})
+            with urllib.request.urlopen(req, timeout=60) as resp, open(path, "wb") as f:
+                f.write(resp.read())
+        except Exception as e:  # noqa: BLE001
+            say(name, ": couldn't download:", e)
+            continue
+        found = sm.detect_people([path])[0]
         fr = Vision.VNDetectFaceRectanglesRequest.alloc().init()
-        h = Vision.VNImageRequestHandler.alloc().initWithURL_options_(NSURL.fileURLWithPath_(img), {})
-        r = h.performRequests_error_([fr], None)
-        say("faces in the photo:", len(fr.results() or []), "| ok:", r)
-    except Exception as e:  # noqa: BLE001
-        say("face check failed:", e)
-    if not people:
-        say("tracking test skipped: nobody found in the photo")
+        Vision.VNImageRequestHandler.alloc().initWithURL_options_(NSURL.fileURLWithPath_(path), {}).performRequests_error_([fr], None)
+        say(f"{name}: {os.path.getsize(path)} bytes, people {len(found)}, faces {len(fr.results() or [])}",
+            [tuple(round(v, 2) for v in p) for p in found[:6]], "| error:", sm.LAST.get("vision_error"),
+            "| processor only:", sm.CPU_ONLY[0])
+        if found and img is None:
+            img, people = path, found
+    if img is None:
+        say("tracking test skipped: Apple's detector found nobody in any test photo on this build machine")
         return
     dj = max(people, key=lambda p: p[3] * p[4])          # the biggest, surest person: the DJ in front
     probe = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height",
