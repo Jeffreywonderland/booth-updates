@@ -1,5 +1,14 @@
 [
  {
+  "version": "0.57.0",
+  "date": "2026-12-10",
+  "notes": [
+   "One-camera sets: sync a single camera to the mixer (or its own sound) and booth lists only the drops that camera filmed (Filmed drops only, on by default)",
+   "One-camera clips start and end with the footage, never on black: a drop filmed for 20 seconds makes a 20-second clip",
+   "Autopilot follows the same rule for one-camera sets"
+  ]
+ },
+ {
   "version": "0.56.0",
   "date": "2026-12-10",
   "notes": [
@@ -490,15 +499,6 @@
    "Autopilot (overnight ProRes, resumes if interrupted, keeps the Mac awake)",
    "client presets with file naming",
    "same-night teaser"
-  ]
- },
- {
-  "version": "0.25.0",
-  "date": "2026-11-30",
-  "notes": [
-   "Project manager (where each project lives, rename, duplicate, Trash, Show in Finder, exports folder)",
-   "Esc closes windows",
-   "fixes: exported ticks lost on reload, shortcuts firing behind windows, same-name projects overwriting, wrong disk-space estimate"
   ]
  }
 ]

@@ -1,6 +1,6 @@
 {
-  "version": "0.56.0",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.56.0.zip",
-  "sha256": "cf99d8fc985ca71ddd4f0fa6faa21b1255d667dfe2dbe7a4b6824b9b5e8191e1",
-  "notes": "Watch: a \u25b6 Watch button (W) in Edit and a \u25b6 on every Export card renders the clip as it will export, small and fast, and plays it smoothly with no stutter. Kept until you change the clip; Approve straight from the player; Fixed: camera files like C0032.MP4 showing greyed out when picking individual videos (Videos\u2026 button); The folder picker's button now says Use This Folder; The memory meter checks less often, so it never competes with playback"
+  "version": "0.57.0",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.57.0.zip",
+  "sha256": "f1cb1dfcbefc01069cfa989ac44152857e9e99a8caaabd42d2b82bf9a42fb5f4",
+  "notes": "One-camera sets: sync a single camera to the mixer (or its own sound) and booth lists only the drops that camera filmed (Filmed drops only, on by default); One-camera clips start and end with the footage, never on black: a drop filmed for 20 seconds makes a 20-second clip; Autopilot follows the same rule for one-camera sets"
 }
