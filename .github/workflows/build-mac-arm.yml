@@ -1,9 +1,10 @@
 # Builds the complete booth.app for Apple Silicon (M1 and later) and publishes it in the "mac-app" release,
 # where the installer and the download button get it. Apple Silicon comes first:
-# - it has its own queue: a new build waits its turn instead of cancelling one that is waiting for a Mac;
-# - it runs after every booth update, so the download always matches the newest booth;
-# - every two hours it checks whether the download is behind (GitHub sometimes has no Apple Silicon
-#   machine free for hours) and builds only if it is.
+# - "quick": built on one of GitHub's Intel Macs (always available) as soon as there's a new booth, so the
+#   download is never behind. Every program and library is checked to be Apple Silicon code.
+# - "full": built on a real Apple Silicon Mac with the complete start-up test (opens booth.app like a
+#   double-click). GitHub is often out of these Macs; this build waits its turn and, every two hours, tries
+#   again until it has passed for the newest booth. When it passes, its app replaces the quick one.
 name: Build booth for Mac (Apple Silicon)
 on:
   workflow_dispatch:
@@ -21,35 +22,61 @@ jobs:
   check:
     runs-on: ubuntu-latest
     outputs:
-      need: ${{ steps.v.outputs.need }}
+      quick: ${{ steps.v.outputs.quick }}
+      full: ${{ steps.v.outputs.full }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
       - id: v
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           want=$(python3 -c "import json;print(json.load(open('friends.json'))['version'])")
-          have=$(gh release download mac-app -p booth-mac-arm64.version -O - 2>/dev/null || echo none)
-          echo "newest booth: $want · Apple Silicon download: $have"
-          if [ "${{ github.event_name }}" = "schedule" ] && [ "$want" = "$have" ]; then echo "need=no" >> "$GITHUB_OUTPUT"; else echo "need=yes" >> "$GITHUB_OUTPUT"; fi
-  build:
+          have=$(gh release download mac-app -p booth-mac-arm64.version -O - 2>/dev/null | tr -d '[:space:]' || true)
+          tested=$(gh release download mac-app -p booth-mac-arm64.tested -O - 2>/dev/null || true)
+          echo "newest booth: $want · Apple Silicon download: ${have:-none} · tested: ${tested:-unknown}"
+          force=no; [ "${{ github.event_name }}" = "push" ] && git diff --name-only HEAD~1 HEAD | grep -q '^build/\|^.github/' && force=yes
+          if [ "$want" != "$have" ] || [ "$force" = yes ]; then echo "quick=yes" >> "$GITHUB_OUTPUT"; else echo "quick=no" >> "$GITHUB_OUTPUT"; fi
+          if [ "$tested" != "$want apple-silicon-start-up-test" ] || [ "$force" = yes ]; then echo "full=yes" >> "$GITHUB_OUTPUT"; else echo "full=no" >> "$GITHUB_OUTPUT"; fi
+        shell: bash
+  quick:
     needs: check
-    if: needs.check.outputs.need == 'yes'
+    if: needs.check.outputs.quick == 'yes'
+    runs-on: macos-15-intel
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build booth.app for Apple Silicon (on an Intel Mac)
+        run: ARCH=arm64 bash build/build_app.sh
+      - name: Publish, unless the full Apple Silicon build already published this version
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view mac-app >/dev/null 2>&1 || gh release create mac-app --title "booth for Mac (complete app)" --notes "The complete booth app." --latest
+          ver=$(cat dist/booth-mac-arm64.version)
+          tested=$(gh release download mac-app -p booth-mac-arm64.tested -O - 2>/dev/null || true)
+          if [ "$tested" = "$ver apple-silicon-start-up-test" ]; then echo "the fully tested build is already published"; exit 0; fi
+          gh release upload mac-app dist/booth-mac-arm64.zip dist/booth-mac-arm64.zip.sha256 dist/booth-mac-arm64.version \
+            dist/booth-mac-arm64.tested dist/startup-log-arm64.txt --clobber
+  full:
+    needs: check
+    if: needs.check.outputs.full == 'yes'
     runs-on: macos-latest
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
-      - name: Build booth.app for Apple Silicon
+      - name: Build and fully test booth.app on Apple Silicon
         run: ARCH=arm64 bash build/build_app.sh
       - name: Publish the start-up test log (also when the build fails)
         if: always()
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release view mac-app >/dev/null 2>&1 || gh release create mac-app --title "booth for Mac (complete app)" --notes "The complete booth app." --latest
           [ -f dist/startup-log-arm64.txt ] && gh release upload mac-app dist/startup-log-arm64.txt --clobber || true
       - name: Publish to the mac-app release
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release upload mac-app dist/booth-mac-arm64.zip dist/booth-mac-arm64.zip.sha256 dist/booth-mac-arm64.version --clobber
+          gh release upload mac-app dist/booth-mac-arm64.zip dist/booth-mac-arm64.zip.sha256 dist/booth-mac-arm64.version \
+            dist/booth-mac-arm64.tested --clobber

@@ -3,6 +3,11 @@
 #   ARCH=arm64|x86_64 build/build_app.sh   (rebuild 2)
 set -euo pipefail
 ARCH="${ARCH:-$(uname -m)}"
+# Built on a Mac of the other kind (an Apple Silicon app on GitHub's Intel Macs when no Apple Silicon Mac is
+# free): everything is made the same way, but the app can't be started here, so the start-up tests are replaced
+# by a check that every program and library in it is built for $ARCH. The full start-up test then runs on a
+# real Apple Silicon Mac.
+CROSS=""; [ "$(uname -m)" = "$ARCH" ] || CROSS=1
 if [ "$ARCH" = "arm64" ]; then TRIPLE="aarch64-apple-darwin"; FF="arm64/1795207104_9.1"; MINOS="12.0";
 else TRIPLE="x86_64-apple-darwin"; FF="amd64/1795212433_9.1"; MINOS="12.0"; fi
 PBS_TAG="20261208"
@@ -34,10 +39,11 @@ curl -fsSL -o "$W/py.tgz" "$PFX/$NAME"
 [ "$(shasum -a 256 "$W/py.tgz" | cut -d' ' -f1)" = "$SUM" ] || { echo "python checksum mismatch"; exit 1; }
 tar -xzf "$W/py.tgz" -C "$R"
 PY="$R/python/bin/python3"
-SITE="$("$PY" -c 'import site; print(site.getsitepackages()[0])')"
+SITE="$R/python/lib/python3.12/site-packages"
 PLAT="macosx_12_0_${ARCH}"
-"$PY" -m pip install -q --no-cache-dir --upgrade pip
-"$PY" -m pip install -q --no-cache-dir --only-binary=:all: --target "$SITE" --upgrade \
+if [ -n "$CROSS" ]; then PIP=(python3 -m pip); python3 -m pip --version >/dev/null 2>&1 || python3 -m ensurepip --upgrade; EXTRA=(--break-system-packages);
+else PIP=("$PY" -m pip); EXTRA=(); "$PY" -m pip install -q --no-cache-dir --upgrade pip; fi
+"${PIP[@]}" install ${EXTRA[@]+"${EXTRA[@]}"} -q --no-cache-dir --only-binary=:all: --target "$SITE" --upgrade \
    --platform "$PLAT" --platform "macosx_11_0_${ARCH}" --platform "macosx_10_13_universal2" --platform "macosx_10_9_universal2" \
    --platform "macosx_11_0_universal2" --platform "macosx_12_0_universal2" --python-version 3.12 --implementation cp \
    numpy scipy pyobjc-core pyobjc-framework-Cocoa pyobjc-framework-WebKit \
@@ -78,8 +84,23 @@ for f in "$R/python/bin/python3.12" "$R/bin/ffmpeg" "$R/bin/ffprobe"; do codesig
 codesign --force -s - "$C/MacOS/booth"
 codesign --force -s - "$APP"
 
-echo "== smoke tests"
 B="$C/MacOS/booth"
+if [ -n "$CROSS" ]; then
+  echo "== built for $ARCH on a $(uname -m) Mac: checking every program and library is $ARCH"
+  BAD=0
+  while IFS= read -r f; do
+    a="$(lipo -archs "$f" 2>/dev/null || true)"
+    case " $a " in *" $ARCH "*) ;; *) echo "   not $ARCH: ${f#$R/} ($a)"; BAD=1;; esac
+  done < <(find "$C/MacOS" "$R/bin" "$R/python/bin" "$R/python/lib" -type f \( -perm -u+x -o -name "*.so" -o -name "*.dylib" \) -exec sh -c 'file -b "$1" | grep -q Mach-O' _ {} \; -print)
+  for m in numpy scipy objc AppKit WebKit Foundation Vision Quartz; do [ -d "$SITE/$m" ] || { echo "   missing: $m"; BAD=1; }; done
+  [ -x "$R/bin/ffmpeg" ] && [ -f "$R/app/automulticam/app.py" ] || BAD=1
+  codesign --verify --deep "$APP" && echo "   signature ok" || BAD=1
+  { if [ "$BAD" = 0 ]; then echo "start-up test: built on an Intel Mac (every part checked: $ARCH). The full start-up test runs on a real Apple Silicon Mac."; else echo "start-up test: FAILED (parts not built for $ARCH)"; fi
+    echo "booth $VER"; } > "$D/startup-log-$ARCH.txt"
+  cat "$D/startup-log-$ARCH.txt"
+  [ "$BAD" = 0 ] || exit 1
+else
+echo "== smoke tests"
 PYTHONPATH="$R/app" BOOTH_CONTENTS="$C" "$B" -c "import numpy, scipy.signal, objc, AppKit, WebKit, Foundation; import automulticam.app, automulticam.launch, automulticam.tandem.api; print('imports ok', numpy.__version__, scipy.__version__)"
 "$R/bin/ffmpeg" -hide_banner -version | head -1
 ( cd "$R/app" && PATH="$R/bin:$PATH" PYTHONPATH="$R/app" "$B" -m automulticam.app --no-browser --port 8799 --port-file "$W/port" > "$W/engine.out" 2>&1 & echo $! > "$W/pid" )
@@ -119,10 +140,12 @@ if [ -n "$OK" ] && { grep -q "Traceback" "$W/startup.out" || ! pgrep -f "MacOS/b
 cat "$D/startup-log-$ARCH.txt"
 pkill -f "$C/MacOS/booth" 2>/dev/null || true
 [ -n "$OK" ] || { echo "booth did not start"; exit 1; }
+fi
 
 echo "== zip"
 rm -f "$D/booth-mac-$ARCH.zip"
 ditto -c -k --keepParent "$APP" "$D/booth-mac-$ARCH.zip"
 shasum -a 256 "$D/booth-mac-$ARCH.zip" | cut -d' ' -f1 > "$D/booth-mac-$ARCH.zip.sha256"
 echo "$VER" > "$D/booth-mac-$ARCH.version"
+if [ -n "$CROSS" ]; then echo "$VER built-on-intel" > "$D/booth-mac-$ARCH.tested"; else echo "$VER apple-silicon-start-up-test" > "$D/booth-mac-$ARCH.tested"; fi
 du -sh "$APP" "$D/booth-mac-$ARCH.zip"
