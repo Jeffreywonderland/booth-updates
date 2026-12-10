@@ -1,6 +1,6 @@
 {
-  "version": "0.49.0",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.49.0.zip",
-  "sha256": "34fa801e7f29db8f84640c16785e8990c944d20cd7d25d38edd0847ce4357474",
-  "notes": "Missing footage? When you open a set, booth checks every camera file and the mixer recording first. If any are missing it tells you which cameras, and the drive name if it's unplugged; Find them in a folder: pick where the footage is now (a gig folder or a whole drive). booth finds every missing file inside it and remembers the new place; Your sync fixes, trims and camera layouts follow the files, and booth reuses the saved sync instead of re-reading the cameras; Drives that come back under a new name (T7 \u2192 T7 1) are fixed automatically; Works for camera sets and for Syncaila, Premiere, Resolve and Final Cut XMLs"
+  "version": "0.50.0",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.50.0.zip",
+  "sha256": "3a3d6483e833d156528e356d32debb01dc55042f431796d6106380dbe86a4ba4",
+  "notes": "Earlier versions: booth now keeps backup copies of every project on this Mac, about every 10 minutes while you edit, plus how it was when you opened it; Restore one from Set settings \u2192 Project \u2192 Earlier versions, or from a set's \u22ef menu on the home screen; What you have now is kept as a version before restoring, so you can always switch back; Old copies thin out by themselves (all of the last 2 hours, then hourly, then daily for 2 months), and renamed projects keep their versions"
 }

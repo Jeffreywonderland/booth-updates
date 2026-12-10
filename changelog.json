@@ -1,5 +1,15 @@
 [
  {
+  "version": "0.50.0",
+  "date": "2026-12-10",
+  "notes": [
+   "Earlier versions: booth now keeps backup copies of every project on this Mac, about every 10 minutes while you edit, plus how it was when you opened it",
+   "Restore one from Set settings → Project → Earlier versions, or from a set's ⋯ menu on the home screen",
+   "What you have now is kept as a version before restoring, so you can always switch back",
+   "Old copies thin out by themselves (all of the last 2 hours, then hourly, then daily for 2 months), and renamed projects keep their versions"
+  ]
+ },
+ {
   "version": "0.49.0",
   "date": "2026-12-10",
   "notes": [
@@ -477,13 +487,6 @@
   "date": "2026-11-29",
   "notes": [
    "I / O keys set any clip's (or the full set's) start and end at the playhead"
-  ]
- },
- {
-  "version": "0.19.0",
-  "date": "2026-11-29",
-  "notes": [
-   "Sync & trim tab on the timeline: drag cameras to line up with the mixer, drag ends to trim"
   ]
  }
 ]
