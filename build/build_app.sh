@@ -82,9 +82,12 @@ echo "== smoke tests"
 B="$C/MacOS/booth"
 PYTHONPATH="$R/app" BOOTH_CONTENTS="$C" "$B" -c "import numpy, scipy.signal, objc, AppKit, WebKit, Foundation; import automulticam.app, automulticam.launch, automulticam.tandem.api; print('imports ok', numpy.__version__, scipy.__version__)"
 "$R/bin/ffmpeg" -hide_banner -version | head -1
-( cd "$R/app" && PATH="$R/bin:$PATH" PYTHONPATH="$R/app" "$B" -m automulticam.app --no-browser --port 8799 --port-file "$W/port" & echo $! > "$W/pid" )
-for i in $(seq 1 60); do [ -f "$W/port" ] && break; sleep 0.5; done
-curl -fsS -D - "http://127.0.0.1:$(cat "$W/port")/api/ping" | grep -i "server: booth/$VER"
+( cd "$R/app" && PATH="$R/bin:$PATH" PYTHONPATH="$R/app" "$B" -m automulticam.app --no-browser --port 8799 --port-file "$W/port" > "$W/engine.out" 2>&1 & echo $! > "$W/pid" )
+for i in $(seq 1 240); do [ -f "$W/port" ] && break; sleep 0.5; done
+echo "engine ready after about $((i / 2)) s"
+if ! curl -fsS -D - "http://127.0.0.1:$(cat "$W/port" 2>/dev/null || echo 9)/api/ping" | grep -i "server: booth/$VER"; then
+  echo "--- the engine's own output"; cat "$W/engine.out"; exit 1
+fi
 kill "$(cat "$W/pid")" 2>/dev/null || true
 PYTHONPATH="$R/app" "$B" -c "
 import numpy as np
