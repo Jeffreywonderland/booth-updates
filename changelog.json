@@ -1,5 +1,16 @@
 [
  {
+  "version": "0.47.0",
+  "date": "2026-12-09",
+  "notes": [
+   "New to booth? Open the demo set from the home screen: a short night with three cameras and two drops, made on your Mac, plus a 1-minute guided tour",
+   "? Shortcuts & tips: every shortcut and mouse trick on one sheet (press ? anywhere in a set)",
+   "Tidier top bar: one Appearance button, so Export never gets cut off on smaller screens",
+   "Your sets: search and sort (recent, name, oldest, most left to export)",
+   "The XML tab now says what it reads: Syncaila, Premiere, Resolve and Final Cut"
+  ]
+ },
+ {
   "version": "0.46.5",
   "date": "2026-12-09",
   "notes": [

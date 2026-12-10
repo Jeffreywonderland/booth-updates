@@ -1,6 +1,6 @@
 {
-  "version": "0.46.5",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.46.5.zip",
-  "sha256": "66559ced4f51d1d51493c8c0c7b9963c07b01b80e8b0efa6cd3e7571d595ca25",
-  "notes": "Fixes booth's window not opening (it crashed on newer versions of its Mac window library); The complete app is now tested by opening it exactly like a double-click before every release"
+  "version": "0.47.0",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.47.0.zip",
+  "sha256": "ff27aab5fb1f2873368595a39a0f0e5cfe996919d0fbcb19996c8a8fa09bbbaf",
+  "notes": "New to booth? Open the demo set from the home screen: a short night with three cameras and two drops, made on your Mac, plus a 1-minute guided tour; ? Shortcuts & tips: every shortcut and mouse trick on one sheet (press ? anywhere in a set); Tidier top bar: one Appearance button, so Export never gets cut off on smaller screens; Your sets: search and sort (recent, name, oldest, most left to export); The XML tab now says what it reads: Syncaila, Premiere, Resolve and Final Cut"
 }
