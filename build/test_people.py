@@ -13,7 +13,7 @@ import sys
 import tempfile
 import urllib.request
 
-PHOTOS = ["Bob_Beaman_Nightclub_Munich_1.jpg", "Chab_At_Continental_Dj_Club_(Mexico_City)_2007.JPG",
+PHOTOS = ["Chab_At_Continental_Dj_Club_(Mexico_City)_2007.JPG", "Bob_Beaman_Nightclub_Munich_1.jpg",
           "Shermanology_Performing.jpg", "DJ_Deadly_Buda_performing.jpg"]
 URL = "https://commons.wikimedia.org/wiki/Special:FilePath/{}?width=2400"
 out = []
@@ -64,23 +64,26 @@ def main():
     if img is None:
         say("tracking test skipped: Apple's detector found nobody in any test photo on this build machine")
         return
-    dj = max(people, key=lambda p: p[3] * p[4])          # the biggest, surest person: the DJ in front
+    dj = max(people, key=lambda p: p[3] * p[4])          # the biggest, surest person: the DJ
     probe = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height",
                             "-of", "json", img], capture_output=True, text=True)
     st = json.loads(probe.stdout)["streams"][0]
-    S = 2880 / st["width"]                                 # scale the photo to 2880 wide
-    ih = int(round(st["height"] * S / 2)) * 2
-    if ih < 1080:
-        say("tracking test skipped: photo too short")
-        return
-    px = dj[0] * 2880
-    lo, hi = max(0.0, px - 1920 * 0.85), min(2880 - 1920.0, px - 1920 * 0.15)
+    pw, ph = st["width"], st["height"]
+    k = 600 / max(1.0, dj[3] * ph)                          # the DJ about 600 px tall, like a wide shot
+    sw, sh = int(pw * k) // 2 * 2, int(ph * k) // 2 * 2
+    C, CH = max(sw, 2880), max(sh, 1080)
+    padx, pady = (C - sw) // 2, (CH - sh) // 2
+    px = padx + dj[0] * sw                                  # the DJ's centre on the canvas
+    py = pady + dj[1] * sh
+    y0 = int(min(max(0, py - 540), CH - 1080))
+    lo, hi = max(0.0, px - 1920 * 0.85), min(C - 1920.0, px - 1920 * 0.15)
     if hi <= lo:
-        lo = hi = min(max(0.0, px - 960), 960.0)
-    y0 = int(min(max(0, dj[1] * ih - 540), ih - 1080))
+        lo = hi = min(max(0.0, px - 960), C - 1920.0)
     mid, amp = (lo + hi) / 2, (hi - lo) / 2
+    say(f"test video: DJ {600}px tall, pans {amp * 2:.0f}px")
     vid = os.path.join(d, "pan.mp4")
-    vf = (f"scale=2880:{ih},crop=1920:1080:x='{mid:.1f}+{amp:.1f}*sin(2*PI*t/8)':y={y0},format=yuv420p")
+    vf = (f"scale={sw}:{sh},pad={C}:{CH}:{padx}:{pady}:color=0x101014,"
+          f"crop=1920:1080:x='{mid:.1f}+{amp:.1f}*sin(2*PI*t/8)':y={y0},format=yuv420p")
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-loop", "1", "-i", img, "-vf", vf, "-t", "16", "-r", "25",
                     "-c:v", "libx264", "-preset", "veryfast", vid], check=True)
     import math
@@ -103,7 +106,7 @@ def main():
             centre = x * (1 - cw) + cw / 2
             inside += abs(truth - centre) < cw / 2 * 0.8
             n += 1
-        return inside / max(1, n), sm.LAST.get("people")
+        return inside / max(1, n), (sm.LAST.get("people"), sm.LAST.get("frames_with_people"), sm.LAST.get("vision_error"))
 
     m, _ = score(False)
     p, used = score(True)

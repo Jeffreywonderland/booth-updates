@@ -1,6 +1,6 @@
 {
-  "version": "0.53.1",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.53.1.zip",
-  "sha256": "accab6f4a4115306f4eba20a2683ec53b9f610e69958b86f1942a912a5ebee15",
-  "notes": "Smart reframe: person detection also works on Macs without a graphics chip to spare (it falls back to the processor)"
+  "version": "0.53.2",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.53.2.zip",
+  "sha256": "ef6212fa54e562c46f392fd2493db7470a9d1bcf8542cb69d5db10af53e4a769",
+  "notes": "Smart reframe: better reporting when person detection isn't used"
 }

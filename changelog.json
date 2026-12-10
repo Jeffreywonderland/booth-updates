@@ -1,5 +1,12 @@
 [
  {
+  "version": "0.53.2",
+  "date": "2026-12-10",
+  "notes": [
+   "Smart reframe: better reporting when person detection isn't used"
+  ]
+ },
+ {
   "version": "0.53.1",
   "date": "2026-12-10",
   "notes": [
@@ -484,16 +491,6 @@
    "shot labels stay inside their boxes",
    "tidy zoom-move buttons",
    "loading bar on the playback light"
-  ]
- },
- {
-  "version": "0.21.0",
-  "date": "2026-11-29",
-  "notes": [
-   "Zoom speed curves",
-   "playback light",
-   "audio meters + compressors",
-   "ProRes-first export (HQ/4444/422) or both"
   ]
  }
 ]
