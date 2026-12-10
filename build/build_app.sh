@@ -98,7 +98,8 @@ clip=ref[sr*12:sr*42]+0.1*rng.standard_normal(sr*30).astype('float32')
 r=match_audio(clip, ref, sr); print('tandem test: offset', r['offset'], 'confidence', r['confidence'])"
 
 echo "== Smart reframe: Apple's person detection"
-PEOPLE_LOG="$W/people.txt" PATH="$R/bin:$PATH" PYTHONPATH="$R/app" "$B" "$(cd "$(dirname "$0")" && pwd)/test_people.py"
+TP="$(cd "$(dirname "$0")" && pwd)/test_people.py"     # run through -c: a bare script path would open the app
+PEOPLE_LOG="$W/people.txt" PATH="$R/bin:$PATH" PYTHONPATH="$R/app" "$B" -c "import runpy, sys; sys.argv=['test_people.py']; runpy.run_path('$TP', run_name='__main__')"
 
 echo "== full start-up test: open booth.app exactly as a double-click would (fresh home folder)"
 TH="$W/home"; mkdir -p "$TH"; SUPP="$TH/Library/Application Support/booth"
