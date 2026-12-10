@@ -1,5 +1,14 @@
 [
  {
+  "version": "0.55.0",
+  "date": "2026-12-10",
+  "notes": [
+   "Live memory meter in the top bar: how much of your Mac's memory is in use (green, yellow when it's tight, red when it's critical)",
+   "Click it for details: booth's own share, compressed memory, swap, memory pressure, free disk space on your Mac and the footage drive",
+   "Playback check: press Play and booth measures dropped frames and stutters, then tells you what would help, with a one-click switch to light preview copies (saved on the footage drive when your Mac is full)"
+  ]
+ },
+ {
   "version": "0.54.0",
   "date": "2026-12-10",
   "notes": [
@@ -487,13 +496,6 @@
   "notes": [
    "Pans (left/right/up/down) on any shot",
    "new 'flow' style and 'Slow drift' moves modelled on the Club Space reference"
-  ]
- },
- {
-  "version": "0.23.0",
-  "date": "2026-11-29",
-  "notes": [
-   "New: 'Already synced (Syncaila)' option keeps every camera exactly where the XML puts it: no re-analysis, no drift changes"
   ]
  }
 ]
