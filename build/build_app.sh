@@ -40,7 +40,8 @@ PLAT="macosx_12_0_${ARCH}"
 "$PY" -m pip install -q --no-cache-dir --only-binary=:all: --target "$SITE" --upgrade \
    --platform "$PLAT" --platform "macosx_11_0_${ARCH}" --platform "macosx_10_13_universal2" --platform "macosx_10_9_universal2" \
    --platform "macosx_11_0_universal2" --platform "macosx_12_0_universal2" --python-version 3.12 --implementation cp \
-   numpy scipy pyobjc-core pyobjc-framework-Cocoa pyobjc-framework-WebKit
+   numpy scipy pyobjc-core pyobjc-framework-Cocoa pyobjc-framework-WebKit \
+   pyobjc-framework-Vision pyobjc-framework-Quartz pyobjc-framework-CoreML
 echo "== slimming"
 rm -rf "$R/python/lib/python3.12/test" "$R/python/lib/python3.12/idlelib" "$R/python/lib/python3.12/tkinter" \
        "$R/python/lib/python3.12/turtledemo" "$R/python/lib/python3.12/ensurepip" "$R/python/lib/tcl"* "$R/python/lib/tk"* \
@@ -93,6 +94,9 @@ for k in range(0, n-400, sr//2): ref[k:k+400]+=rng.uniform(0.5,1.5)*np.hanning(4
 clip=ref[sr*12:sr*42]+0.1*rng.standard_normal(sr*30).astype('float32')
 r=match_audio(clip, ref, sr); print('tandem test: offset', r['offset'], 'confidence', r['confidence'])"
 
+echo "== Smart reframe: Apple's person detection"
+PEOPLE_LOG="$W/people.txt" PATH="$R/bin:$PATH" PYTHONPATH="$R/app" "$B" "$(cd "$(dirname "$0")" && pwd)/test_people.py"
+
 echo "== full start-up test: open booth.app exactly as a double-click would (fresh home folder)"
 TH="$W/home"; mkdir -p "$TH"; SUPP="$TH/Library/Application Support/booth"
 ( cd /; HOME="$TH" "$C/MacOS/booth" > "$W/startup.out" 2>&1 & echo $! > "$W/bpid" )
@@ -106,7 +110,8 @@ sleep 10
 if [ -n "$OK" ] && { grep -q "Traceback" "$W/startup.out" || ! pgrep -f "MacOS/booth$" >/dev/null; }; then OK=""; fi
 { if [ -n "$OK" ]; then echo "start-up test: PASSED"; else echo "start-up test: FAILED"; fi
   echo "--- booth's own output"; cat "$W/startup.out"
-  echo "--- studio.log"; cat "$SUPP/studio.log" 2>/dev/null; echo "--- processes"; ps ax | grep -i "[b]ooth.app" ; } > "$D/startup-log-$ARCH.txt" 2>&1
+  echo "--- studio.log"; cat "$SUPP/studio.log" 2>/dev/null; echo "--- processes"; ps ax | grep -i "[b]ooth.app"
+  echo "--- person detection test"; cat "$W/people.txt" 2>/dev/null; } > "$D/startup-log-$ARCH.txt" 2>&1
 cat "$D/startup-log-$ARCH.txt"
 pkill -f "$C/MacOS/booth" 2>/dev/null || true
 [ -n "$OK" ] || { echo "booth did not start"; exit 1; }

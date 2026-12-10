@@ -1,5 +1,13 @@
 [
  {
+  "version": "0.53.0",
+  "date": "2026-12-10",
+  "notes": [
+   "Smart reframe now recognises people: on a Mac, booth uses Apple's own person detection to find the DJ and follow them, and falls back to following the motion when it can't see anyone",
+   "Text and logos on 9:16 clips now sit inside the TikTok, Reels and Shorts safe zone (above the captions, clear of the buttons), in the preview and in exports"
+  ]
+ },
+ {
   "version": "0.52.0",
   "date": "2026-12-10",
   "notes": [
@@ -486,13 +494,6 @@
   "date": "2026-11-29",
   "notes": [
    "Opening projects: visible progress, and reopening reuses the saved sync (seconds, not minutes)"
-  ]
- },
- {
-  "version": "0.20.2",
-  "date": "2026-11-29",
-  "notes": [
-   "Check for updates: click the version number at the top, or in Settings → Project"
   ]
  }
 ]
