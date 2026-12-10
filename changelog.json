@@ -1,5 +1,18 @@
 [
  {
+  "version": "0.54.0",
+  "date": "2026-12-10",
+  "notes": [
+   "New layout: every set now has three tabs at the top, Import · Edit · Export (⌘1 ⌘2 ⌘3)",
+   "Import: who filmed when across the whole night (files set aside by the sync check shown in yellow), a card per camera, the Tandem sync check and the music. Then Edit by hand, or Autopilot: booth picks your best drops and takes you to Export to approve them",
+   "Edit: the same editor with every manual control",
+   "Export: all your clips side by side. Approve, re-roll or open any in Edit, then export the approved ones in one go, with the export queue right there",
+   "A freshly synced set opens on Import; reopening a set takes you back to the tab you were on",
+   "Social clips / YouTube set moved to ⇧⌘1 / ⇧⌘2",
+   "Tidier top bar on smaller screens"
+  ]
+ },
+ {
   "version": "0.53.2",
   "date": "2026-12-10",
   "notes": [
@@ -481,16 +494,6 @@
   "date": "2026-11-29",
   "notes": [
    "New: 'Already synced (Syncaila)' option keeps every camera exactly where the XML puts it: no re-analysis, no drift changes"
-  ]
- },
- {
-  "version": "0.22.0",
-  "date": "2026-11-29",
-  "notes": [
-   "Sharper audio sync (6-part vote + sample-exact lock, drift fit across the whole file)",
-   "shot labels stay inside their boxes",
-   "tidy zoom-move buttons",
-   "loading bar on the playback light"
   ]
  }
 ]

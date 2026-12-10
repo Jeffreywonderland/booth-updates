@@ -1,6 +1,6 @@
 {
-  "version": "0.53.2",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.53.2.zip",
-  "sha256": "ef6212fa54e562c46f392fd2493db7470a9d1bcf8542cb69d5db10af53e4a769",
-  "notes": "Smart reframe: better reporting when person detection isn't used"
+  "version": "0.54.0",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.54.0.zip",
+  "sha256": "0cef47ba0339cab083d1a41549104704c33f70dd02a6a517a13eebfdb3d7b58e",
+  "notes": "New layout: every set now has three tabs at the top, Import \u00b7 Edit \u00b7 Export (\u23181 \u23182 \u23183); Import: who filmed when across the whole night (files set aside by the sync check shown in yellow), a card per camera, the Tandem sync check and the music. Then Edit by hand, or Autopilot: booth picks your best drops and takes you to Export to approve them; Edit: the same editor with every manual control; Export: all your clips side by side. Approve, re-roll or open any in Edit, then export the approved ones in one go, with the export queue right there; A freshly synced set opens on Import; reopening a set takes you back to the tab you were on; Social clips / YouTube set moved to \u21e7\u23181 / \u21e7\u23182; Tidier top bar on smaller screens"
 }
