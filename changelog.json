@@ -1,5 +1,12 @@
 [
  {
+  "version": "0.46.3",
+  "date": "2026-12-09",
+  "notes": [
+   "Complete app: gives booth more time to start the very first time after installing"
+  ]
+ },
+ {
   "version": "0.46.1",
   "date": "2026-12-09",
   "notes": [

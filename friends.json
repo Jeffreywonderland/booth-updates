@@ -1,6 +1,6 @@
 {
-  "version": "0.46.1",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.46.1.zip",
-  "sha256": "c66791f74a4f7e3b5c52d855ee848f364d5da32591cb57ba75668dcc4b851c7e",
-  "notes": "Groundwork for the complete booth app (its own Python, libraries and FFmpeg inside); booth's own window no longer hands over to Chrome inside the complete app; it explains what went wrong instead"
+  "version": "0.46.3",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.46.3.zip",
+  "sha256": "0b1a1413b38cb9ea6bed4a0e0364841273b40d9d62954ef0a20dbc65e7a11f52",
+  "notes": "Complete app: gives booth more time to start the very first time after installing"
 }
