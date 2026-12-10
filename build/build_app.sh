@@ -93,6 +93,21 @@ for k in range(0, n-400, sr//2): ref[k:k+400]+=rng.uniform(0.5,1.5)*np.hanning(4
 clip=ref[sr*12:sr*42]+0.1*rng.standard_normal(sr*30).astype('float32')
 r=match_audio(clip, ref, sr); print('tandem test: offset', r['offset'], 'confidence', r['confidence'])"
 
+echo "== full start-up test: open booth.app exactly as a double-click would (fresh home folder)"
+TH="$W/home"; mkdir -p "$TH"; SUPP="$TH/Library/Application Support/booth"
+( cd /; HOME="$TH" "$C/MacOS/booth" > "$W/startup.out" 2>&1 & echo $! > "$W/bpid" )
+OK=""
+for i in $(seq 1 360); do
+  if [ -f "$SUPP/port" ] && curl -fsS "http://127.0.0.1:$(cat "$SUPP/port")/api/ping" >/dev/null 2>&1; then OK=1; break; fi
+  sleep 0.5
+done
+sleep 3
+{ echo "start-up test: ${OK:+PASSED}${OK:-FAILED}"; echo "--- booth's own output"; cat "$W/startup.out"
+  echo "--- studio.log"; cat "$SUPP/studio.log" 2>/dev/null; echo "--- processes"; ps ax | grep -i "[b]ooth.app" ; } > "$D/startup-log-$ARCH.txt" 2>&1
+cat "$D/startup-log-$ARCH.txt"
+pkill -f "$C/MacOS/booth" 2>/dev/null || true
+[ -n "$OK" ] || { echo "booth did not start"; exit 1; }
+
 echo "== zip"
 rm -f "$D/booth-mac-$ARCH.zip"
 ditto -c -k --keepParent "$APP" "$D/booth-mac-$ARCH.zip"
