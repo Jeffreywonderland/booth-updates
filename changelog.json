@@ -1,5 +1,13 @@
 [
  {
+  "version": "0.61.3",
+  "date": "2026-12-11",
+  "notes": [
+   "Smooth no longer starts making light copies of every camera file: it plays each clip's multicam preview (tested on 4K: 28 frames a second with no hitches, against 22 with the camera files)",
+   "The playback light now notices a low frame rate, not just stalls"
+  ]
+ },
+ {
   "version": "0.61.2",
   "date": "2026-12-10",
   "notes": [
@@ -496,14 +504,6 @@
   "date": "2026-12-02",
   "notes": [
    "24-hour nights: fix out-of-memory crash (crowd moments), low-memory waveforms and sync for very long files, mixer playback copy for instant seeking, whole-run space check for Autopilot, projects listed right after analysis, helper processes stop when booth quits"
-  ]
- },
- {
-  "version": "0.31.1",
-  "date": "2026-12-02",
-  "notes": [
-   "Works fully offline: fonts now ship inside booth",
-   "friendly message when checking for updates without internet"
   ]
  }
 ]

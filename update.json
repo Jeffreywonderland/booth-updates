@@ -1,6 +1,6 @@
 {
-  "version": "0.61.2",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.61.2.zip",
-  "sha256": "dc92a8f1bac01fc9f03173c4fc404d403c0ff55030a166436a824e36ca5a0f48",
-  "notes": "The memory panel now shows how many video frames per second the preview really puts on screen (the Mac's own counter often reported nothing)"
+  "version": "0.61.3",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.61.3.zip",
+  "sha256": "42d696e0ace229487224edea9f5429f91073273520ded55e4e848ba6b1b4ae5f",
+  "notes": "Smooth no longer starts making light copies of every camera file: it plays each clip's multicam preview (tested on 4K: 28 frames a second with no hitches, against 22 with the camera files); The playback light now notices a low frame rate, not just stalls"
 }
