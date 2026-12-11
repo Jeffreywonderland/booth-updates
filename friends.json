@@ -1,6 +1,6 @@
 {
-  "version": "0.63.2",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.63.2.zip",
-  "sha256": "fb506630fad3e5da41fbc3866476897f5af928aaaa025ca5f81470e47c88bd97",
-  "notes": "Send report now shows where in booth a failed job stopped, so problems can be fixed from the report alone"
+  "version": "0.63.3",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.63.3.zip",
+  "sha256": "15ca7676c8f5551cd66a90b3b69730906b29acbc9f76eba77078ce063879c1fb",
+  "notes": "Fixed: Apple's person detection (Find sideways footage, Smart reframe's people tracking) failed on some Macs with 'key does not exist'. booth now tries other ways of handing it the picture"
 }

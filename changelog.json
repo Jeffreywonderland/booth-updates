@@ -1,5 +1,12 @@
 [
  {
+  "version": "0.63.3",
+  "date": "2026-12-11",
+  "notes": [
+   "Fixed: Apple's person detection (Find sideways footage, Smart reframe's people tracking) failed on some Macs with 'key does not exist'. booth now tries other ways of handing it the picture"
+  ]
+ },
+ {
   "version": "0.63.2",
   "date": "2026-12-11",
   "notes": [
@@ -499,13 +506,6 @@
   "date": "2026-12-05",
   "notes": [
    "Home button: back to your projects from anywhere, and back into the project you left"
-  ]
- },
- {
-  "version": "0.33.0",
-  "date": "2026-12-04",
-  "notes": [
-   "Full camera control (names, jobs, order, move files between cameras, how much each camera is used) and rotate any clip by any angle"
   ]
  }
 ]
