@@ -1,6 +1,6 @@
 {
-  "version": "0.63.1",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.63.1.zip",
-  "sha256": "5f0eeb2ff9939a979c11d464fbbbb8b71f21ec5fb74376c461c98f4b47920c72",
-  "notes": "Fixed: Find sideways footage stopped with an error on the Mac. It now turns the sample frames itself and uses the same person detection as Smart reframe"
+  "version": "0.63.2",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.63.2.zip",
+  "sha256": "fb506630fad3e5da41fbc3866476897f5af928aaaa025ca5f81470e47c88bd97",
+  "notes": "Send report now shows where in booth a failed job stopped, so problems can be fixed from the report alone"
 }
