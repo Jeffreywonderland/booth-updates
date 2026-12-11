@@ -1,5 +1,13 @@
 [
  {
+  "version": "0.63.0",
+  "date": "2026-12-11",
+  "notes": [
+   "Song finder: give booth the artist's tracks (unreleased ones too) and it finds where each plays in the set, even sped up or slowed down a few percent, with or without key lock. Pick them on the new-set form or add them to any set from the Import tab's Songs card. Songs show as their own lane, and Make clips puts a clip on each one, named after the song",
+   "Your style (Edit › ✦ Your style): booth learns from clips you change by hand and then approve or export (clip length, format, which cameras you put on builds and drops, how fast you cut, zoom) and uses those habits wherever booth's own defaults are still in place, in new clips, Re-roll and Autopilot. Every habit is shown in plain words with its own switch, and Forget everything starts over"
+  ]
+ },
+ {
   "version": "0.62.0",
   "date": "2026-12-11",
   "notes": [
@@ -499,13 +507,6 @@
   "notes": [
    "Multicam drops: camera count on every clip, 'Multicam only' filter (on by default), Autopilot and Teaser use only drops filmed by 2+ cameras",
    "clearer update button"
-  ]
- },
- {
-  "version": "0.31.3",
-  "date": "2026-12-03",
-  "notes": [
-   "Export window fits the screen: Export button always visible at the bottom, the options scroll, fewer save-location buttons"
   ]
  }
 ]

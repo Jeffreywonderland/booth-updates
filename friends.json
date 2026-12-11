@@ -1,6 +1,6 @@
 {
-  "version": "0.62.0",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.62.0.zip",
-  "sha256": "f221a2c577ea5e506ee8dffcb7b672bfad9db68ec304f0fd6ce340e4e04f307e",
-  "notes": "Find sideways footage (Edit \u203a Selected shot \u203a Rotate, or the command list): Apple's person detection checks the camera files your clips use and lists any filmed on their side, with a one-click turn (undo with \u2318Z); You can stop booth making preview copies: click its progress pill in the top bar. Copies made so far are kept, nothing half-written is left behind; booth now says what's still running when an update has to wait (it used to say 'exports' even when it wasn't)"
+  "version": "0.63.0",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.63.0.zip",
+  "sha256": "b6ba268f9cb34ccc7670da89841ce5e61b29225fed885093612ea521a1533f33",
+  "notes": "Song finder: give booth the artist's tracks (unreleased ones too) and it finds where each plays in the set, even sped up or slowed down a few percent, with or without key lock. Pick them on the new-set form or add them to any set from the Import tab's Songs card. Songs show as their own lane, and Make clips puts a clip on each one, named after the song; Your style (Edit \u203a \u2726 Your style): booth learns from clips you change by hand and then approve or export (clip length, format, which cameras you put on builds and drops, how fast you cut, zoom) and uses those habits wherever booth's own defaults are still in place, in new clips, Re-roll and Autopilot. Every habit is shown in plain words with its own switch, and Forget everything starts over"
 }
