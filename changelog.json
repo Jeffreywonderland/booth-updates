@@ -1,5 +1,14 @@
 [
  {
+  "version": "0.62.0",
+  "date": "2026-12-11",
+  "notes": [
+   "Find sideways footage (Edit › Selected shot › Rotate, or the command list): Apple's person detection checks the camera files your clips use and lists any filmed on their side, with a one-click turn (undo with ⌘Z)",
+   "You can stop booth making preview copies: click its progress pill in the top bar. Copies made so far are kept, nothing half-written is left behind",
+   "booth now says what's still running when an update has to wait (it used to say 'exports' even when it wasn't)"
+  ]
+ },
+ {
   "version": "0.61.3",
   "date": "2026-12-11",
   "notes": [
@@ -497,13 +506,6 @@
   "date": "2026-12-03",
   "notes": [
    "Export window fits the screen: Export button always visible at the bottom, the options scroll, fewer save-location buttons"
-  ]
- },
- {
-  "version": "0.31.2",
-  "date": "2026-12-02",
-  "notes": [
-   "24-hour nights: fix out-of-memory crash (crowd moments), low-memory waveforms and sync for very long files, mixer playback copy for instant seeking, whole-run space check for Autopilot, projects listed right after analysis, helper processes stop when booth quits"
   ]
  }
 ]
