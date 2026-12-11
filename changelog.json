@@ -1,5 +1,16 @@
 [
  {
+  "version": "0.59.0",
+  "date": "2026-12-10",
+  "notes": [
+   "Fixed: a preview copy or multicam preview could freeze forever when ffmpeg had a lot to report, which kept an old booth running in the background using memory",
+   "A stuck ffmpeg job is now stopped after 3 minutes with no progress, with a message instead of hanging",
+   "When booth starts, it stops any older booth engine still running and closes leftover booth Chrome windows from it",
+   "A job frozen for 30 minutes no longer keeps booth from quitting or updating",
+   "Thumbnails and sound-wave caches no longer grow all session"
+  ]
+ },
+ {
   "version": "0.58.0",
   "date": "2026-12-10",
   "notes": [
@@ -494,13 +505,6 @@
   "date": "2026-12-01",
   "notes": [
    "Full / Smooth preview switch in the play bar (light 540p copies made on demand, exports always full quality)"
-  ]
- },
- {
-  "version": "0.27.0",
-  "date": "2026-12-01",
-  "notes": [
-   "Autopilot can render the full live set (16:9 ProRes, 1080p or camera resolution) along with the clips"
   ]
  }
 ]

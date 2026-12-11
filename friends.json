@@ -1,6 +1,6 @@
 {
-  "version": "0.58.0",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.58.0.zip",
-  "sha256": "ffa2c8bc830964e563e5459f61120ab8b2f39346f089fa81aa0e253d18a68f37",
-  "notes": "Smooth Edit playback: booth builds a multicam preview for each clip (every camera side by side in one small video, like a nested multicam in Premiere). Edit plays that one file, so cuts are instant and nothing stutters. Built automatically, the open clip first; Full in the play bar goes back to the camera files; Zoom: Apply to all shots (this clip) and All clips buttons under the Zoom slider; Zoom now starts at 100% instead of 106%; One-camera sets are left as shot: no cuts, no zoom, no moves, in the camera's own shape (16:9 for a landscape camera), and a clip up to 3 minutes is used whole, first frame to last; Export page: a render bar under each clip with its progress and time left"
+  "version": "0.59.0",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.59.0.zip",
+  "sha256": "e6e80d06d36c4c33c5b002bf1e1049f3f6a51a2b26256264ab1f178456eec593",
+  "notes": "Fixed: a preview copy or multicam preview could freeze forever when ffmpeg had a lot to report, which kept an old booth running in the background using memory; A stuck ffmpeg job is now stopped after 3 minutes with no progress, with a message instead of hanging; When booth starts, it stops any older booth engine still running and closes leftover booth Chrome windows from it; A job frozen for 30 minutes no longer keeps booth from quitting or updating; Thumbnails and sound-wave caches no longer grow all session"
 }
