@@ -1,6 +1,6 @@
 {
-  "version": "0.61.1",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.61.1.zip",
-  "sha256": "84bef13f1e8223ed6191378d727f32c00cf44969e35fefc980dff67ef0226ca9",
-  "notes": "Smoother multicam preview on Mac: it's now cropped by a plain frame instead of a mask, which the Mac draws much faster; The playback light no longer turns orange for a moment at cuts when no frames are lost"
+  "version": "0.61.2",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.61.2.zip",
+  "sha256": "dc92a8f1bac01fc9f03173c4fc404d403c0ff55030a166436a824e36ca5a0f48",
+  "notes": "The memory panel now shows how many video frames per second the preview really puts on screen (the Mac's own counter often reported nothing)"
 }

@@ -1,5 +1,12 @@
 [
  {
+  "version": "0.61.2",
+  "date": "2026-12-10",
+  "notes": [
+   "The memory panel now shows how many video frames per second the preview really puts on screen (the Mac's own counter often reported nothing)"
+  ]
+ },
+ {
   "version": "0.61.1",
   "date": "2026-12-10",
   "notes": [
@@ -497,17 +504,6 @@
   "notes": [
    "Works fully offline: fonts now ship inside booth",
    "friendly message when checking for updates without internet"
-  ]
- },
- {
-  "version": "0.31.0",
-  "date": "2026-12-01",
-  "notes": [
-   "Long nights (12h+): music read in 15-min pieces following each DJ's tempo, low memory",
-   "split mixer recordings joined",
-   "camera-clock check for sync",
-   "DJ lineup with per-DJ clips, {dj} naming, grouped clip list",
-   "Autopilot on an open project"
   ]
  }
 ]
