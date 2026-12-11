@@ -1,5 +1,15 @@
 [
  {
+  "version": "0.61.0",
+  "date": "2026-12-10",
+  "notes": [
+   "Smooth Edit preview on Mac: the multicam preview now loads while it waits to be shown (the Mac's web view wouldn't load a hidden video), so cuts no longer fall back to the camera files",
+   "The memory panel says what the preview is really playing: the multicam preview, light copies or the camera files",
+   "The demo set no longer shows your last set's cameras while it's being made, and doesn't restart the tour if you've taken it",
+   "After an update, booth tells you to quit and reopen once so the menu bar updates too (File › Storage and the other new items)"
+  ]
+ },
+ {
   "version": "0.60.0",
   "date": "2026-12-10",
   "notes": [
@@ -498,15 +508,6 @@
   "notes": [
    "Export size: 1080p / 4K / camera pixels (ProRes) and 1080p / 4K (MP4)",
    "camera rows can pick video files directly (Videos… / Folder…)"
-  ]
- },
- {
-  "version": "0.29.0",
-  "date": "2026-12-01",
-  "notes": [
-   "ProRes 422 LT option",
-   "full live sets default to LT (about half the size of HQ)",
-   "clip and set ProRes choices remembered separately"
   ]
  }
 ]

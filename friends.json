@@ -1,6 +1,6 @@
 {
-  "version": "0.60.0",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.60.0.zip",
-  "sha256": "085353927f873e2335525346203a1be2796a46277aa1070d1395619f0af11217",
-  "notes": "Storage window (File \u203a Storage, or from the memory meter): see how much space booth uses for watch copies, preview copies, multicam previews, the sync cache, earlier versions and the demo, and clear any of them with one click. Your footage and exports are never touched; Send report: when something in booth fails, a red Send report button appears in the top bar. One click makes a report for Jeffrey with what failed, its full log and your Mac details; Failed jobs now say what they were (Preview copy, Sync, Export\u2026) with a plainer message"
+  "version": "0.61.0",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.61.0.zip",
+  "sha256": "dd81392a288ce6b13f8da0f2f2d13cdf9c2e8f44404977bbcf030a0c84f6f365",
+  "notes": "Smooth Edit preview on Mac: the multicam preview now loads while it waits to be shown (the Mac's web view wouldn't load a hidden video), so cuts no longer fall back to the camera files; The memory panel says what the preview is really playing: the multicam preview, light copies or the camera files; The demo set no longer shows your last set's cameras while it's being made, and doesn't restart the tour if you've taken it; After an update, booth tells you to quit and reopen once so the menu bar updates too (File \u203a Storage and the other new items)"
 }
