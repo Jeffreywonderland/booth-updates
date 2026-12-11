@@ -1,5 +1,13 @@
 [
  {
+  "version": "0.61.1",
+  "date": "2026-12-10",
+  "notes": [
+   "Smoother multicam preview on Mac: it's now cropped by a plain frame instead of a mask, which the Mac draws much faster",
+   "The playback light no longer turns orange for a moment at cuts when no frames are lost"
+  ]
+ },
+ {
   "version": "0.61.0",
   "date": "2026-12-10",
   "notes": [
@@ -500,14 +508,6 @@
    "camera-clock check for sync",
    "DJ lineup with per-DJ clips, {dj} naming, grouped clip list",
    "Autopilot on an open project"
-  ]
- },
- {
-  "version": "0.30.0",
-  "date": "2026-12-01",
-  "notes": [
-   "Export size: 1080p / 4K / camera pixels (ProRes) and 1080p / 4K (MP4)",
-   "camera rows can pick video files directly (Videos… / Folder…)"
   ]
  }
 ]
