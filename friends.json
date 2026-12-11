@@ -1,6 +1,6 @@
 {
-  "version": "0.63.0",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.63.0.zip",
-  "sha256": "b6ba268f9cb34ccc7670da89841ce5e61b29225fed885093612ea521a1533f33",
-  "notes": "Song finder: give booth the artist's tracks (unreleased ones too) and it finds where each plays in the set, even sped up or slowed down a few percent, with or without key lock. Pick them on the new-set form or add them to any set from the Import tab's Songs card. Songs show as their own lane, and Make clips puts a clip on each one, named after the song; Your style (Edit \u203a \u2726 Your style): booth learns from clips you change by hand and then approve or export (clip length, format, which cameras you put on builds and drops, how fast you cut, zoom) and uses those habits wherever booth's own defaults are still in place, in new clips, Re-roll and Autopilot. Every habit is shown in plain words with its own switch, and Forget everything starts over"
+  "version": "0.63.1",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.63.1.zip",
+  "sha256": "5f0eeb2ff9939a979c11d464fbbbb8b71f21ec5fb74376c461c98f4b47920c72",
+  "notes": "Fixed: Find sideways footage stopped with an error on the Mac. It now turns the sample frames itself and uses the same person detection as Smart reframe"
 }

@@ -1,5 +1,12 @@
 [
  {
+  "version": "0.63.1",
+  "date": "2026-12-11",
+  "notes": [
+   "Fixed: Find sideways footage stopped with an error on the Mac. It now turns the sample frames itself and uses the same person detection as Smart reframe"
+  ]
+ },
+ {
   "version": "0.63.0",
   "date": "2026-12-11",
   "notes": [
@@ -499,14 +506,6 @@
   "date": "2026-12-04",
   "notes": [
    "Position controls: drag the picture to reframe a shot, left/right and up/down sliders near the top, Center, same for this camera or for all clips (remembered for new edits)"
-  ]
- },
- {
-  "version": "0.32.0",
-  "date": "2026-12-03",
-  "notes": [
-   "Multicam drops: camera count on every clip, 'Multicam only' filter (on by default), Autopilot and Teaser use only drops filmed by 2+ cameras",
-   "clearer update button"
   ]
  }
 ]
