@@ -1,6 +1,6 @@
 {
-  "version": "0.59.0",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.59.0.zip",
-  "sha256": "e6e80d06d36c4c33c5b002bf1e1049f3f6a51a2b26256264ab1f178456eec593",
-  "notes": "Fixed: a preview copy or multicam preview could freeze forever when ffmpeg had a lot to report, which kept an old booth running in the background using memory; A stuck ffmpeg job is now stopped after 3 minutes with no progress, with a message instead of hanging; When booth starts, it stops any older booth engine still running and closes leftover booth Chrome windows from it; A job frozen for 30 minutes no longer keeps booth from quitting or updating; Thumbnails and sound-wave caches no longer grow all session"
+  "version": "0.60.0",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.60.0.zip",
+  "sha256": "085353927f873e2335525346203a1be2796a46277aa1070d1395619f0af11217",
+  "notes": "Storage window (File \u203a Storage, or from the memory meter): see how much space booth uses for watch copies, preview copies, multicam previews, the sync cache, earlier versions and the demo, and clear any of them with one click. Your footage and exports are never touched; Send report: when something in booth fails, a red Send report button appears in the top bar. One click makes a report for Jeffrey with what failed, its full log and your Mac details; Failed jobs now say what they were (Preview copy, Sync, Export\u2026) with a plainer message"
 }

@@ -1,5 +1,14 @@
 [
  {
+  "version": "0.60.0",
+  "date": "2026-12-10",
+  "notes": [
+   "Storage window (File › Storage, or from the memory meter): see how much space booth uses for watch copies, preview copies, multicam previews, the sync cache, earlier versions and the demo, and clear any of them with one click. Your footage and exports are never touched",
+   "Send report: when something in booth fails, a red Send report button appears in the top bar. One click makes a report for Jeffrey with what failed, its full log and your Mac details",
+   "Failed jobs now say what they were (Preview copy, Sync, Export…) with a plainer message"
+  ]
+ },
+ {
   "version": "0.59.0",
   "date": "2026-12-10",
   "notes": [
@@ -498,13 +507,6 @@
    "ProRes 422 LT option",
    "full live sets default to LT (about half the size of HQ)",
    "clip and set ProRes choices remembered separately"
-  ]
- },
- {
-  "version": "0.28.0",
-  "date": "2026-12-01",
-  "notes": [
-   "Full / Smooth preview switch in the play bar (light 540p copies made on demand, exports always full quality)"
   ]
  }
 ]
