@@ -1,6 +1,6 @@
 {
-  "version": "0.63.8",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.63.8.zip",
-  "sha256": "d7e8f9ec7886756a318a1c476d8cfdfe8c2061069ccce3f17362a231f6f90608",
-  "notes": "0.63.8: autopilot 'review first' option; re-exporting a fixed clip replaces its earlier file; a stopped re-export keeps the old file"
+  "version": "0.63.9",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.63.9.zip",
+  "sha256": "0601d6c67a5819e34f80da30063f25bc2913cd40330faaab0e652481e7396494",
+  "notes": "0.63.9: hover a clip on the Export page to play it; a set opens from its project file, never an old copy in the window"
 }

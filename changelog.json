@@ -1,5 +1,12 @@
 [
  {
+  "version": "0.63.9",
+  "date": "2026-12-12",
+  "notes": [
+   "0.63.9: hover a clip on the Export page to play it; a set opens from its project file, never an old copy in the window"
+  ]
+ },
+ {
   "version": "0.63.8",
   "date": "2026-12-12",
   "notes": [
@@ -497,13 +504,6 @@
   "date": "2026-12-05",
   "notes": [
    "booth's own app icon: give Apple's compiler the macOS SDK so the window helper builds"
-  ]
- },
- {
-  "version": "0.34.1",
-  "date": "2026-12-05",
-  "notes": [
-   "booth's own app icon: build the window helper against Apple's developer-tools Python where it really lives"
   ]
  }
 ]
