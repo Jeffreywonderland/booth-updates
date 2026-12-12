@@ -1,5 +1,12 @@
 [
  {
+  "version": "0.64.5",
+  "date": "2026-12-12",
+  "notes": [
+   "0.64.5: autopilot never exports on a sync it couldn't double-check; a clear warning when the second sync engine can't run"
+  ]
+ },
+ {
   "version": "0.64.4",
   "date": "2026-12-12",
   "notes": [
@@ -496,14 +503,6 @@
   "date": "2026-12-09",
   "notes": [
    "Custom .cube opens Finder straight away, file browser no longer hidden behind Settings, Insta360 I-Log option, LUTs found in Downloads"
-  ]
- },
- {
-  "version": "0.38.0",
-  "date": "2026-12-09",
-  "notes": [
-   "Drag and drop: drop an XML, camera videos or folders, mixer audio or a .booth project onto booth",
-   "drop a folder on the Export window to save there"
   ]
  }
 ]
