@@ -1,5 +1,12 @@
 [
  {
+  "version": "0.64.1",
+  "date": "2026-12-12",
+  "notes": [
+   "0.64.1: the clips-or-folder picker still picks several clips in a window from before 0.64; restart once for folders"
+  ]
+ },
+ {
   "version": "0.64.0",
   "date": "2026-12-12",
   "notes": [
@@ -497,13 +504,6 @@
   "date": "2026-12-06",
   "notes": [
    "Bug fixes: switching export format no longer re-ticks clips, plain-English error messages, rotate controls always ready, home card stays on your set, Esc closes menus"
-  ]
- },
- {
-  "version": "0.35.0",
-  "date": "2026-12-05",
-  "notes": [
-   "New home screen: pick up your last set in one click, three simple ways to start a new one, and your sets as picture cards"
   ]
  }
 ]

@@ -1,6 +1,6 @@
 {
-  "version": "0.64.0",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.64.0.zip",
-  "sha256": "d321fc68bb790484713c1ce658613b06b9fa53cb334822c61f9aadb3c9f92c8c",
-  "notes": "0.64.0: drag clips or folders onto a camera row, the mixer or songs; one picker takes files and folders together"
+  "version": "0.64.1",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.64.1.zip",
+  "sha256": "f81d576b0a73da065055dbdadcbccc6091b8b7c78d7d446f40c6bc092b54e1c2",
+  "notes": "0.64.1: the clips-or-folder picker still picks several clips in a window from before 0.64; restart once for folders"
 }
