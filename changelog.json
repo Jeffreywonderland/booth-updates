@@ -1,5 +1,12 @@
 [
  {
+  "version": "0.64.3",
+  "date": "2026-12-12",
+  "notes": [
+   "0.64.3: Cancel all in the Exports list; Stop autopilot and Resume on the Export page banner"
+  ]
+ },
+ {
   "version": "0.64.2",
   "date": "2026-12-12",
   "notes": [
@@ -497,13 +504,6 @@
   "date": "2026-12-09",
   "notes": [
    "Exports use about half the memory, and a guard keeps booth under 16 GB (or 70% of your Mac's memory)"
-  ]
- },
- {
-  "version": "0.36.0",
-  "date": "2026-12-09",
-  "notes": [
-   "booth by Jeffrey Wonderland, a Feedback button, and updates that keep working after the first one on new installs"
   ]
  }
 ]

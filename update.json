@@ -1,6 +1,6 @@
 {
-  "version": "0.64.2",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.64.2.zip",
-  "sha256": "4f9c718cf8da86318e65ca5fcb8f994e93b4c44b5a180d9e6795f361f3ef9fb8",
-  "notes": "0.64.2: pick the shape of autopilot's clips (9:16, 4:5, 1:1, 16:9, or several); changing it no longer resets the autopilot checkboxes"
+  "version": "0.64.3",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.64.3.zip",
+  "sha256": "9036cfdbd99149af00cce3017212e6ecac7de0efca612a080d89c93385303999",
+  "notes": "0.64.3: Cancel all in the Exports list; Stop autopilot and Resume on the Export page banner"
 }
