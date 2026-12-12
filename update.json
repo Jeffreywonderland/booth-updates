@@ -1,6 +1,6 @@
 {
-  "version": "0.63.5",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.63.5.zip",
-  "sha256": "295a2688e41e22e12d280395fd72bf6267e3fe7ec9faa89697ec6a21ea438f09",
-  "notes": "0.63.5: one camera \u2014 every recording becomes a clip; never cuts clips where nothing was filmed"
+  "version": "0.63.6",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.63.6.zip",
+  "sha256": "4c43d4680b8db6fa1a25b7b433bd2fda244ced82c27093aaaa9fcb5106fd673a",
+  "notes": "0.63.6: standard clip is 15 s before the drop and 15 s after (30 s max), one camera and multicam"
 }

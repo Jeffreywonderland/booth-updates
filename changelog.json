@@ -1,5 +1,12 @@
 [
  {
+  "version": "0.63.6",
+  "date": "2026-12-12",
+  "notes": [
+   "0.63.6: standard clip is 15 s before the drop and 15 s after (30 s max), one camera and multicam"
+  ]
+ },
+ {
   "version": "0.63.5",
   "date": "2026-12-12",
   "notes": [
@@ -498,14 +505,6 @@
   "date": "2026-12-05",
   "notes": [
    "booth's window shows booth's own icon (Dock, Stage Manager, ⌘-Tab) instead of Python's"
-  ]
- },
- {
-  "version": "0.33.3",
-  "date": "2026-12-05",
-  "notes": [
-   "Fix 'Load failed': booth's engine no longer shuts down while the window is hidden in Stage Manager, minimised or the Mac sleeps",
-   "the window restarts booth by itself if the engine ever stops"
   ]
  }
 ]
