@@ -1,6 +1,6 @@
 {
-  "version": "0.64.3",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.64.3.zip",
-  "sha256": "9036cfdbd99149af00cce3017212e6ecac7de0efca612a080d89c93385303999",
-  "notes": "0.64.3: Cancel all in the Exports list; Stop autopilot and Resume on the Export page banner"
+  "version": "0.64.4",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.64.4.zip",
+  "sha256": "319e25e06f02ec5ceb23ce9c118908dd931a7c0c7889510941b90d688b6c58b1",
+  "notes": "0.64.4: Export page lists only this set's exports; select several clips to approve or delete them (exported files can go to the Trash)"
 }
