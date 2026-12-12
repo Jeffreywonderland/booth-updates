@@ -1,5 +1,12 @@
 [
  {
+  "version": "0.63.7",
+  "date": "2026-12-12",
+  "notes": [
+   "0.63.7: Export page shows 'Autopilot finished' with one Open folder button; autopilot clips no longer lost to an older autosave"
+  ]
+ },
+ {
   "version": "0.63.6",
   "date": "2026-12-12",
   "notes": [
@@ -498,13 +505,6 @@
   "notes": [
    "Fix the music by hand: relabel sections (intro, groove, breakdown, build-up, drop), move section edges, move, add or remove drops",
    "clips re-edit to match and it's kept with the project"
-  ]
- },
- {
-  "version": "0.33.4",
-  "date": "2026-12-05",
-  "notes": [
-   "booth's window shows booth's own icon (Dock, Stage Manager, ⌘-Tab) instead of Python's"
   ]
  }
 ]

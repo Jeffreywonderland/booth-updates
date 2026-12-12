@@ -1,6 +1,6 @@
 {
-  "version": "0.63.6",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.63.6.zip",
-  "sha256": "4c43d4680b8db6fa1a25b7b433bd2fda244ced82c27093aaaa9fcb5106fd673a",
-  "notes": "0.63.6: standard clip is 15 s before the drop and 15 s after (30 s max), one camera and multicam"
+  "version": "0.63.7",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.63.7.zip",
+  "sha256": "743ab0e866054f3571827d705bebff26af49d7b870fdf8b68549908d5e0cfa9d",
+  "notes": "0.63.7: Export page shows 'Autopilot finished' with one Open folder button; autopilot clips no longer lost to an older autosave"
 }
