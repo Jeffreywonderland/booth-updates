@@ -1,5 +1,12 @@
 [
  {
+  "version": "0.63.8",
+  "date": "2026-12-12",
+  "notes": [
+   "0.63.8: autopilot 'review first' option; re-exporting a fixed clip replaces its earlier file; a stopped re-export keeps the old file"
+  ]
+ },
+ {
   "version": "0.63.7",
   "date": "2026-12-12",
   "notes": [
@@ -497,14 +504,6 @@
   "date": "2026-12-05",
   "notes": [
    "booth's own app icon: build the window helper against Apple's developer-tools Python where it really lives"
-  ]
- },
- {
-  "version": "0.34.0",
-  "date": "2026-12-05",
-  "notes": [
-   "Fix the music by hand: relabel sections (intro, groove, breakdown, build-up, drop), move section edges, move, add or remove drops",
-   "clips re-edit to match and it's kept with the project"
   ]
  }
 ]

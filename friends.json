@@ -1,6 +1,6 @@
 {
-  "version": "0.63.7",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.63.7.zip",
-  "sha256": "743ab0e866054f3571827d705bebff26af49d7b870fdf8b68549908d5e0cfa9d",
-  "notes": "0.63.7: Export page shows 'Autopilot finished' with one Open folder button; autopilot clips no longer lost to an older autosave"
+  "version": "0.63.8",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.63.8.zip",
+  "sha256": "d7e8f9ec7886756a318a1c476d8cfdfe8c2061069ccce3f17362a231f6f90608",
+  "notes": "0.63.8: autopilot 'review first' option; re-exporting a fixed clip replaces its earlier file; a stopped re-export keeps the old file"
 }
