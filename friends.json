@@ -1,6 +1,6 @@
 {
-  "version": "0.63.9",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.63.9.zip",
-  "sha256": "0601d6c67a5819e34f80da30063f25bc2913cd40330faaab0e652481e7396494",
-  "notes": "0.63.9: hover a clip on the Export page to play it; a set opens from its project file, never an old copy in the window"
+  "version": "0.64.0",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.64.0.zip",
+  "sha256": "d321fc68bb790484713c1ce658613b06b9fa53cb334822c61f9aadb3c9f92c8c",
+  "notes": "0.64.0: drag clips or folders onto a camera row, the mixer or songs; one picker takes files and folders together"
 }

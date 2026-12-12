@@ -1,5 +1,12 @@
 [
  {
+  "version": "0.64.0",
+  "date": "2026-12-12",
+  "notes": [
+   "0.64.0: drag clips or folders onto a camera row, the mixer or songs; one picker takes files and folders together"
+  ]
+ },
+ {
   "version": "0.63.9",
   "date": "2026-12-12",
   "notes": [
@@ -497,13 +504,6 @@
   "date": "2026-12-05",
   "notes": [
    "New home screen: pick up your last set in one click, three simple ways to start a new one, and your sets as picture cards"
-  ]
- },
- {
-  "version": "0.34.2",
-  "date": "2026-12-05",
-  "notes": [
-   "booth's own app icon: give Apple's compiler the macOS SDK so the window helper builds"
   ]
  }
 ]
