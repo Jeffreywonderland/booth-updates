@@ -1,6 +1,6 @@
 {
-  "version": "0.63.4",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.63.4.zip",
-  "sha256": "5872e94009c8393ab05d22164da59719693c96443a4dd5a918748df9926ebb1e",
-  "notes": "0.63.4: one-camera autopilot keeps the camera's shape (no crop to 9:16) and makes a short teaser"
+  "version": "0.63.5",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.63.5.zip",
+  "sha256": "295a2688e41e22e12d280395fd72bf6267e3fe7ec9faa89697ec6a21ea438f09",
+  "notes": "0.63.5: one camera \u2014 every recording becomes a clip; never cuts clips where nothing was filmed"
 }

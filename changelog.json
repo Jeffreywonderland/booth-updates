@@ -1,5 +1,12 @@
 [
  {
+  "version": "0.63.5",
+  "date": "2026-12-12",
+  "notes": [
+   "0.63.5: one camera — every recording becomes a clip; never cuts clips where nothing was filmed"
+  ]
+ },
+ {
   "version": "0.63.4",
   "date": "2026-12-12",
   "notes": [
@@ -499,13 +506,6 @@
   "notes": [
    "Fix 'Load failed': booth's engine no longer shuts down while the window is hidden in Stage Manager, minimised or the Mac sleeps",
    "the window restarts booth by itself if the engine ever stops"
-  ]
- },
- {
-  "version": "0.33.2",
-  "date": "2026-12-05",
-  "notes": [
-   "Zooms and pans keep the same speed right up to the cut (no slow-down at the end)"
   ]
  }
 ]
