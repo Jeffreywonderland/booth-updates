@@ -1,6 +1,6 @@
 {
-  "version": "0.63.3",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.63.3.zip",
-  "sha256": "15ca7676c8f5551cd66a90b3b69730906b29acbc9f76eba77078ce063879c1fb",
-  "notes": "Fixed: Apple's person detection (Find sideways footage, Smart reframe's people tracking) failed on some Macs with 'key does not exist'. booth now tries other ways of handing it the picture"
+  "version": "0.63.4",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.63.4.zip",
+  "sha256": "5872e94009c8393ab05d22164da59719693c96443a4dd5a918748df9926ebb1e",
+  "notes": "0.63.4: one-camera autopilot keeps the camera's shape (no crop to 9:16) and makes a short teaser"
 }

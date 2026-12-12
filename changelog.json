@@ -1,5 +1,12 @@
 [
  {
+  "version": "0.63.4",
+  "date": "2026-12-12",
+  "notes": [
+   "0.63.4: one-camera autopilot keeps the camera's shape (no crop to 9:16) and makes a short teaser"
+  ]
+ },
+ {
   "version": "0.63.3",
   "date": "2026-12-11",
   "notes": [
@@ -499,13 +506,6 @@
   "date": "2026-12-05",
   "notes": [
    "Zooms and pans keep the same speed right up to the cut (no slow-down at the end)"
-  ]
- },
- {
-  "version": "0.33.1",
-  "date": "2026-12-05",
-  "notes": [
-   "Home button: back to your projects from anywhere, and back into the project you left"
   ]
  }
 ]
