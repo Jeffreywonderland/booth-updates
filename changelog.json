@@ -1,5 +1,12 @@
 [
  {
+  "version": "0.64.6",
+  "date": "2026-12-14",
+  "notes": [
+   "0.64.6: Edit playback follows a 48 kHz copy of the music (44.1 kHz mixer files made the playhead run ~8% slow and stutter); playhead speed shown in the playback meter"
+  ]
+ },
+ {
   "version": "0.64.5",
   "date": "2026-12-12",
   "notes": [
@@ -496,13 +503,6 @@
    "Open synced XMLs from Final Cut Pro (.fcpxml), Premiere, DaVinci Resolve and PluralEyes, not just Syncaila",
    "Waveforms in the Audio window: drag a camera's wave to line it up with the mixer",
    "The playhead keeps moving even if the mixer audio stalls"
-  ]
- },
- {
-  "version": "0.38.1",
-  "date": "2026-12-09",
-  "notes": [
-   "Custom .cube opens Finder straight away, file browser no longer hidden behind Settings, Insta360 I-Log option, LUTs found in Downloads"
   ]
  }
 ]
