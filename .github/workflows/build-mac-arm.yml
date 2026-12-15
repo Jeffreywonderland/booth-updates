@@ -3,10 +3,10 @@
 # - "quick": built on one of GitHub's Intel Macs (always available) as soon as there's a new booth, so the
 #   download is never behind. Every program and library is checked to be Apple Silicon code.
 # - "full": built on a real Apple Silicon Mac with the complete start-up test (opens booth.app like a
-#   double-click). GitHub is often out of these Macs, so it asks for two kinds at once (macOS 14 and 15 on
-#   Apple Silicon) and the first to pass publishes. If GitHub has none free, the job is skipped quietly
-#   (no failure email) and tried again two hours later, until it has passed for the newest booth.
-#   When it passes, its app replaces the quick one.
+#   double-click). GitHub has had no Apple Silicon Mac free for this repository for days, and a job it
+#   can't find a Mac for fails the whole run (an email every two hours). So this one only runs when started
+#   by hand: Actions → "Build booth for Mac (Apple Silicon)" → Run workflow. When it passes, its app
+#   replaces the quick one.
 name: Build booth for Mac (Apple Silicon)
 on:
   workflow_dispatch:
@@ -67,13 +67,8 @@ jobs:
           exit 1
   full:
     needs: check
-    if: needs.check.outputs.full == 'yes'
-    strategy:
-      fail-fast: false
-      matrix:
-        os: [macos-15, macos-14]
-    runs-on: ${{ matrix.os }}
-    continue-on-error: true      # no Apple Silicon Mac free at GitHub is not a broken build: try again later
+    if: needs.check.outputs.full == 'yes' && github.event_name == 'workflow_dispatch'
+    runs-on: macos-15
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
@@ -85,13 +80,10 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           [ -f dist/startup-log-arm64.txt ] && gh release upload mac-app dist/startup-log-arm64.txt --clobber || true
-      - name: Publish to the mac-app release (unless the other Apple Silicon Mac already did)
+      - name: Publish to the mac-app release
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          ver=$(cat dist/booth-mac-arm64.version)
-          tested=$(gh release download mac-app -p booth-mac-arm64.tested -O - 2>/dev/null || true)
-          if [ "$tested" = "$ver apple-silicon-start-up-test" ]; then echo "already published by the other Mac"; exit 0; fi
           for i in 1 2 3; do
             gh release upload mac-app dist/booth-mac-arm64.zip dist/booth-mac-arm64.zip.sha256 dist/booth-mac-arm64.version \
               dist/booth-mac-arm64.tested --clobber && exit 0
