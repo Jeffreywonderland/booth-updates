@@ -5,14 +5,39 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["build/**", ".github/workflows/build-mac.yml"]
+    paths: ["build/**", ".github/workflows/build-mac.yml", "friends.json"]
+  schedule:
+    - cron: "47 */6 * * *"     # catch up when an earlier try found no Intel Mac free
 permissions:
   contents: write
 concurrency:
   group: build-mac-intel
-  cancel-in-progress: true
+  cancel-in-progress: false   # a scheduled try never cancels a build in progress
 jobs:
+  check:
+    runs-on: ubuntu-latest
+    outputs:
+      go: ${{ steps.v.outputs.go }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - id: v
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          want=$(python3 -c "import json;print(json.load(open('friends.json'))['version'])")
+          have=$(gh release download mac-app -p booth-mac-x86_64.version -O - 2>/dev/null | tr -d '[:space:]' || true)
+          echo "newest booth: $want · Intel download: ${have:-none}"
+          go=no; [ "$want" != "$have" ] && go=yes
+          [ "${{ github.event_name }}" = "workflow_dispatch" ] && go=yes
+          [ "${{ github.event_name }}" = "push" ] && git diff --name-only HEAD~1 HEAD | grep -q '^build/\|^.github/' && go=yes
+          echo "go=$go" >> "$GITHUB_OUTPUT"
   build:
+    needs: check
+    if: needs.check.outputs.go == 'yes'
+    continue-on-error: true      # no Intel Mac free at GitHub is not a broken build: the schedule tries again
     strategy:
       fail-fast: false
       matrix:
@@ -37,4 +62,8 @@ jobs:
         run: |
           gh release view mac-app >/dev/null 2>&1 || gh release create mac-app --title "booth for Mac (complete app)" \
             --notes "The complete booth app: its own Python, libraries and FFmpeg inside. Installed by install.sh." --latest
-          gh release upload mac-app dist/booth-mac-${{ matrix.arch }}.zip dist/booth-mac-${{ matrix.arch }}.zip.sha256 dist/booth-mac-${{ matrix.arch }}.version --clobber
+          for i in 1 2 3; do
+            gh release upload mac-app dist/booth-mac-${{ matrix.arch }}.zip dist/booth-mac-${{ matrix.arch }}.zip.sha256 dist/booth-mac-${{ matrix.arch }}.version --clobber && exit 0
+            sleep 20
+          done
+          exit 1
