@@ -1,5 +1,12 @@
 [
  {
+  "version": "0.64.7",
+  "date": "2026-12-16",
+  "notes": [
+   "0.64.7: full-set exports finish faster (shots joined and music added in one pass, loudness measured while rendering, no extra rewrite for long sets) and the bar keeps moving through the final step instead of sitting at 100%"
+  ]
+ },
+ {
   "version": "0.64.6",
   "date": "2026-12-14",
   "notes": [
@@ -494,15 +501,6 @@
   "notes": [
    "Friends get every update at the same time as Jeffrey",
    "Updates show up within seconds of release, and booth checks every 5 minutes"
-  ]
- },
- {
-  "version": "0.39.0",
-  "date": "2026-12-09",
-  "notes": [
-   "Open synced XMLs from Final Cut Pro (.fcpxml), Premiere, DaVinci Resolve and PluralEyes, not just Syncaila",
-   "Waveforms in the Audio window: drag a camera's wave to line it up with the mixer",
-   "The playhead keeps moving even if the mixer audio stalls"
   ]
  }
 ]

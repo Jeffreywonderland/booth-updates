@@ -1,6 +1,6 @@
 {
-  "version": "0.64.6",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.64.6.zip",
-  "sha256": "c1cc71081b4b92e2b6caed86fbf634483559cd3bdd8f2d3cc9eb723e66ddd47b",
-  "notes": "0.64.6: Edit playback follows a 48 kHz copy of the music (44.1 kHz mixer files made the playhead run ~8% slow and stutter); playhead speed shown in the playback meter"
+  "version": "0.64.7",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.64.7.zip",
+  "sha256": "386fa3206d0f645ad4516d44762a3f3a015fefe0e4f0af31db6a050808f45e20",
+  "notes": "0.64.7: full-set exports finish faster (shots joined and music added in one pass, loudness measured while rendering, no extra rewrite for long sets) and the bar keeps moving through the final step instead of sitting at 100%"
 }
