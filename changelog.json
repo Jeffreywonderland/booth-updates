@@ -1,5 +1,14 @@
 [
  {
+  "version": "0.65.0",
+  "date": "2026-12-28",
+  "notes": [
+   "Welcome to Warm-up: booth is out of Soundcheck and into its Alpha",
+   "New WARM-UP badge by the logo: click it to see where booth is headed (Warm-up, then Build-up, then The Drop)",
+   "About and the home footer show the version, phase and update channel"
+  ]
+ },
+ {
   "version": "0.64.15",
   "date": "2026-12-27",
   "notes": [
@@ -498,13 +507,6 @@
    "Resize the Audio and Exports windows: drag the striped bottom-right corner",
    "Waveform lanes grow when you make the Audio window taller",
    "booth remembers each window's size; double-click its top bar to reset"
-  ]
- },
- {
-  "version": "0.42.3",
-  "date": "2026-12-09",
-  "notes": [
-   "Opening a camera's Picture settings no longer sneaks into your next ⌘Z"
   ]
  }
 ]

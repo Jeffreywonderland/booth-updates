@@ -1,6 +1,6 @@
 {
-  "version": "0.64.15",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.64.15.zip",
-  "sha256": "6696822fdaa3adbbd4d9228751dced1fff617f948c65f545d9fae3a246ce90fa",
-  "notes": "Smoother playback: booth now changes a camera's speed about 10x less often to keep it in step with the music (each change could make the picture stutter), and catches up faster after a cut; Picture and sound line up: the picture waits for the Mac's audio delay, measured automatically; New in the playback panel: Picture waits for the sound, with -10 ms / +10 ms to fine-tune it for headphones or Bluetooth speakers; Full-res copies are made at low priority so they don't slow down your playback"
+  "version": "0.65.0",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.65.0.zip",
+  "sha256": "425c8256aebfe2736714137a712dab6b1916548b28603085e96ec730f3e8b264",
+  "notes": "Welcome to Warm-up: booth is out of Soundcheck and into its Alpha; New WARM-UP badge by the logo: click it to see where booth is headed (Warm-up, then Build-up, then The Drop); About and the home footer show the version, phase and update channel"
 }
