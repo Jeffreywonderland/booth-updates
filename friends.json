@@ -1,6 +1,6 @@
 {
-  "version": "0.64.10",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.64.10.zip",
-  "sha256": "d827196448e91a9da389ba7855f7c67ecd6aa63fe45cbcf96f7df4b15b8e4b71",
-  "notes": "Full quality now plays smoothly at full resolution: booth makes full-res copies your Mac's video chip can play (camera files it can't, like Sony 4K 4:2:2 10-bit), clips first, in the background. Exports still use your originals; No more black flash at camera cuts: the next camera is decoded and ready before the cut; Playback waits for the first picture instead of starting on black"
+  "version": "0.64.11",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.64.11.zip",
+  "sha256": "c1f248132cb88b373600795cc21cf065be6ae493653c176b3b54a433a84559ec",
+  "notes": "New export window: three big steps (what you're making, which shapes, quality) and where to save; Shapes are drawn as their real shape: tap the ones you want for every clip, or switch to Different per clip for a clip-by-clip grid; Client presets are big buttons at the top, and Save as preset stores your shapes, ProRes and folder in the client; The footer counts the videos before you export; Fix: a client's shapes now actually apply when you pick the client"
 }

@@ -1,5 +1,16 @@
 [
  {
+  "version": "0.64.11",
+  "date": "2026-12-27",
+  "notes": [
+   "New export window: three big steps (what you're making, which shapes, quality) and where to save",
+   "Shapes are drawn as their real shape: tap the ones you want for every clip, or switch to Different per clip for a clip-by-clip grid",
+   "Client presets are big buttons at the top, and Save as preset stores your shapes, ProRes and folder in the client",
+   "The footer counts the videos before you export",
+   "Fix: a client's shapes now actually apply when you pick the client"
+  ]
+ },
+ {
   "version": "0.64.10",
   "date": "2026-12-27",
   "notes": [
@@ -494,15 +505,6 @@
   "notes": [
    "Drag the Audio and Exports windows anywhere by their top bar",
    "Shrink the Audio window to just its bar with –"
-  ]
- },
- {
-  "version": "0.41.0",
-  "date": "2026-12-09",
-  "notes": [
-   "Zoom the Audio window waveforms from 2 minutes down to 50 ms (buttons, ⌘ + scroll or pinch)",
-   "Zoomed in, you see the real sound waves plus a line for every video frame",
-   "New −1 ms / +1 ms nudges"
   ]
  }
 ]
