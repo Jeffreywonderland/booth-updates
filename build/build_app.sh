@@ -47,7 +47,8 @@ else PIP=("$PY" -m pip); EXTRA=(); "$PY" -m pip install -q --no-cache-dir --upgr
    --platform "$PLAT" --platform "macosx_11_0_${ARCH}" --platform "macosx_10_13_universal2" --platform "macosx_10_9_universal2" \
    --platform "macosx_11_0_universal2" --platform "macosx_12_0_universal2" --python-version 3.12 --implementation cp \
    numpy scipy pyobjc-core pyobjc-framework-Cocoa pyobjc-framework-WebKit \
-   pyobjc-framework-Vision pyobjc-framework-Quartz pyobjc-framework-CoreML
+   pyobjc-framework-Vision pyobjc-framework-Quartz pyobjc-framework-CoreML \
+   pyobjc-framework-CoreAudio pyobjc-framework-CoreMedia pyobjc-framework-AVFoundation
 echo "== slimming"
 rm -rf "$R/python/lib/python3.12/test" "$R/python/lib/python3.12/idlelib" "$R/python/lib/python3.12/tkinter" \
        "$R/python/lib/python3.12/turtledemo" "$R/python/lib/python3.12/ensurepip" "$R/python/lib/tcl"* "$R/python/lib/tk"* \

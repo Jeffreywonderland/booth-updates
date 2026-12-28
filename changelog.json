@@ -1,5 +1,14 @@
 [
  {
+  "version": "0.66.0",
+  "date": "2026-12-28",
+  "notes": [
+   "New: the Mac's own video engine plays Edit (Apple's AVFoundation, as in Final Cut Pro): the whole clip plays as one timeline with hardware decoding, frames ready ahead, exact cuts and picture locked to the sound. Turn it off in the playback panel if anything looks wrong",
+   "Light preview copies are now ProRes Proxy on Macs (every frame stands alone, decoded by the ProRes chips): instant cuts and scrubbing",
+   "The first time, booth fetches the Apple video engine bindings in the background (about a minute)"
+  ]
+ },
+ {
   "version": "0.65.2",
   "date": "2026-12-28",
   "notes": [
@@ -498,14 +507,6 @@
    "Every menu has Undo and Redo",
    "Save a still frame as a full-quality JPEG (⇧S or right-click the picture)",
    "Your own keyboard shortcuts: ⚙ Set settings → Shortcuts"
-  ]
- },
- {
-  "version": "0.43.1",
-  "date": "2026-12-09",
-  "notes": [
-   "Hover the red “Update … · Restart” button to read exactly what's in the update before you install it",
-   "After you check for updates and one is found, its patch notes pop up on their own for a few seconds"
   ]
  }
 ]
