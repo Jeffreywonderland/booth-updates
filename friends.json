@@ -1,6 +1,6 @@
 {
-  "version": "0.66.2",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.66.2.zip",
-  "sha256": "13579906414ca67c26d01fa6a0294b4e41854ac2951a7e0ab05ecfdcc9da060c",
-  "notes": "Mac's own player: cameras that store a rotation tag (sideways mounts, phones) now play upright and framed correctly"
+  "version": "0.66.3",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.66.3.zip",
+  "sha256": "429deff025baf36d17996ef714014baef3c88e2ff85809252ad7eacc13f18063",
+  "notes": "Playback panel and the playback light measure the Mac's own player: frames drawn per second and frames dropped"
 }

@@ -1,5 +1,12 @@
 [
  {
+  "version": "0.66.3",
+  "date": "2026-12-28",
+  "notes": [
+   "Playback panel and the playback light measure the Mac's own player: frames drawn per second and frames dropped"
+  ]
+ },
+ {
   "version": "0.66.2",
   "date": "2026-12-28",
   "notes": [
@@ -496,13 +503,6 @@
    "Opening booth now installs any new update first, so you always start on the newest version",
    "Closing booth fetches a waiting update and gets it ready, so the next open is instant",
    "Updates never interrupt an export that's running"
-  ]
- },
- {
-  "version": "0.44.2",
-  "date": "2026-12-09",
-  "notes": [
-   "booth is now by Jeffrey Wonderland & Alves"
   ]
  }
 ]
