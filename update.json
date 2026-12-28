@@ -1,6 +1,6 @@
 {
-  "version": "0.64.8",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.64.8.zip",
-  "sha256": "293b64960f3d13d153670c219ca27ac13509a584fe4c7b2a45689b2d10426a96",
-  "notes": "Edit playback: the music now plays from decoded chunks on the Mac's audio clock, so the playhead runs at exactly real time (it was running at 84% on fast Macs, making playback slow and stuttery); playback meter shows where the music plays from"
+  "version": "0.64.9",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.64.9.zip",
+  "sha256": "3b36b67657169e9c2a8e2a5eedfa1fa42dd2cab4c2adcb7e58fbaea554097e4d",
+  "notes": "Camera sound plays on the same audio clock as the music: no stutter when camera audio is mixed in; \u21c4 Swap cameras (Shift-X): same cuts, the two cameras swapped; no black at camera switches: the last picture holds until the next camera is ready, and in Full quality the next camera warms up 3 s ahead"
 }
