@@ -1,6 +1,6 @@
 {
-  "version": "0.66.4",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.66.4.zip",
-  "sha256": "e151080dcfaaca85db8616bb8090741457058b5f55ed1bb99bd4836ee23b97eb",
-  "notes": "Fix: with the Mac's own player, a clip now keeps playing when it loops back to its start instead of freezing on the first frame"
+  "version": "0.66.5",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.66.5.zip",
+  "sha256": "1cbe007820662aea62fa6cf9f72f51ef00154649c3fa3163b87940aaf207b80f",
+  "notes": "No more pause when you change a camera while playing: booth readies the updated edit on a second player and hands over on the exact frame, in sync with the music; Volume changes no longer rebuild the preview; Fix: clips no longer start (or end) with a split-second flash of one camera and a quick zoom. The auto-edit gives that sliver to the next shot, and your existing clips are cleaned up when the set opens"
 }

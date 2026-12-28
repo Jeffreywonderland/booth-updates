@@ -1,5 +1,14 @@
 [
  {
+  "version": "0.66.5",
+  "date": "2026-12-28",
+  "notes": [
+   "No more pause when you change a camera while playing: booth readies the updated edit on a second player and hands over on the exact frame, in sync with the music",
+   "Volume changes no longer rebuild the preview",
+   "Fix: clips no longer start (or end) with a split-second flash of one camera and a quick zoom. The auto-edit gives that sliver to the next shot, and your existing clips are cleaned up when the set opens"
+  ]
+ },
+ {
   "version": "0.66.4",
   "date": "2026-12-28",
   "notes": [
@@ -491,16 +500,6 @@
   "notes": [
    "Groundwork for the complete booth app (its own Python, libraries and FFmpeg inside)",
    "booth's own window no longer hands over to Chrome inside the complete app; it explains what went wrong instead"
-  ]
- },
- {
-  "version": "0.46.0",
-  "date": "2026-12-09",
-  "notes": [
-   "Tandem sync engine (by Alves) built in: when booth syncs cameras itself, Tandem checks every file by sound as a second opinion",
-   "A file only counts as synced when Tandem is sure (confidence 6+) and both engines agree; anything else is set aside as not synced, never placed on a guess (bring it back from Cameras → Not used)",
-   "Short files take Tandem's position (accurate to about 0.1 ms); long files keep booth's drift-corrected placement",
-   "New ✓ Check sync button (Sync & trim, and Set settings → Sync) checks any set, including Syncaila / Premiere / Final Cut XMLs, and can move a file to where Tandem hears it"
   ]
  }
 ]
