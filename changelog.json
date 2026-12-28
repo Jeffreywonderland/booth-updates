@@ -1,5 +1,12 @@
 [
  {
+  "version": "0.66.4",
+  "date": "2026-12-28",
+  "notes": [
+   "Fix: with the Mac's own player, a clip now keeps playing when it loops back to its start instead of freezing on the first frame"
+  ]
+ },
+ {
   "version": "0.66.3",
   "date": "2026-12-28",
   "notes": [
@@ -494,15 +501,6 @@
    "A file only counts as synced when Tandem is sure (confidence 6+) and both engines agree; anything else is set aside as not synced, never placed on a guess (bring it back from Cameras → Not used)",
    "Short files take Tandem's position (accurate to about 0.1 ms); long files keep booth's drift-corrected placement",
    "New ✓ Check sync button (Sync & trim, and Set settings → Sync) checks any set, including Syncaila / Premiere / Final Cut XMLs, and can move a file to where Tandem hears it"
-  ]
- },
- {
-  "version": "0.45.0",
-  "date": "2026-12-09",
-  "notes": [
-   "Opening booth now installs any new update first, so you always start on the newest version",
-   "Closing booth fetches a waiting update and gets it ready, so the next open is instant",
-   "Updates never interrupt an export that's running"
   ]
  }
 ]

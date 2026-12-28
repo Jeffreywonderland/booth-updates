@@ -1,6 +1,6 @@
 {
-  "version": "0.66.3",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.66.3.zip",
-  "sha256": "429deff025baf36d17996ef714014baef3c88e2ff85809252ad7eacc13f18063",
-  "notes": "Playback panel and the playback light measure the Mac's own player: frames drawn per second and frames dropped"
+  "version": "0.66.4",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.66.4.zip",
+  "sha256": "e151080dcfaaca85db8616bb8090741457058b5f55ed1bb99bd4836ee23b97eb",
+  "notes": "Fix: with the Mac's own player, a clip now keeps playing when it loops back to its start instead of freezing on the first frame"
 }
