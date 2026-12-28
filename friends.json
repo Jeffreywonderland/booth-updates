@@ -1,6 +1,6 @@
 {
-  "version": "0.66.0",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.66.0.zip",
-  "sha256": "55c03e39885393d60b0669ddfe86343099e0c83772d7f7b0259abae76260149c",
-  "notes": "New: the Mac's own video engine plays Edit (Apple's AVFoundation, as in Final Cut Pro): the whole clip plays as one timeline with hardware decoding, frames ready ahead, exact cuts and picture locked to the sound. Turn it off in the playback panel if anything looks wrong; Light preview copies are now ProRes Proxy on Macs (every frame stands alone, decoded by the ProRes chips): instant cuts and scrubbing; The first time, booth fetches the Apple video engine bindings in the background (about a minute)"
+  "version": "0.66.1",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.66.1.zip",
+  "sha256": "2eb6e551c2b27b91c635307a42abef99e9a5bfc13c2ebf7f110c5750cdcb5e57",
+  "notes": "Mac's own player: also fetches Apple's Quartz bindings when booth's Python doesn't have them"
 }
