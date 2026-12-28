@@ -1,6 +1,6 @@
 {
-  "version": "0.64.7",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.64.7.zip",
-  "sha256": "386fa3206d0f645ad4516d44762a3f3a015fefe0e4f0af31db6a050808f45e20",
-  "notes": "0.64.7: full-set exports finish faster (shots joined and music added in one pass, loudness measured while rendering, no extra rewrite for long sets) and the bar keeps moving through the final step instead of sitting at 100%"
+  "version": "0.64.8",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.64.8.zip",
+  "sha256": "293b64960f3d13d153670c219ca27ac13509a584fe4c7b2a45689b2d10426a96",
+  "notes": "Edit playback: the music now plays from decoded chunks on the Mac's audio clock, so the playhead runs at exactly real time (it was running at 84% on fast Macs, making playback slow and stuttery); playback meter shows where the music plays from"
 }

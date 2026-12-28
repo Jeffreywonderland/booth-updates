@@ -1,5 +1,13 @@
 [
  {
+  "version": "0.64.8",
+  "date": "2026-12-27",
+  "notes": [
+   "Edit playback: the music now plays from decoded chunks on the Mac's audio clock, so the playhead runs at exactly real time (it was running at 84% on fast Macs, making playback slow and stuttery)",
+   "playback meter shows where the music plays from"
+  ]
+ },
+ {
   "version": "0.64.7",
   "date": "2026-12-16",
   "notes": [
@@ -493,14 +501,6 @@
   "notes": [
    "Turn each camera's own sound on or off with the 🔊 next to its button",
    "Several mics can be on at once; booth keeps the overall level even"
-  ]
- },
- {
-  "version": "0.39.1",
-  "date": "2026-12-09",
-  "notes": [
-   "Friends get every update at the same time as Jeffrey",
-   "Updates show up within seconds of release, and booth checks every 5 minutes"
   ]
  }
 ]
