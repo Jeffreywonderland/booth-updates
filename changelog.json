@@ -1,5 +1,13 @@
 [
  {
+  "version": "0.65.2",
+  "date": "2026-12-28",
+  "notes": [
+   "The Warm-up welcome card has a Don't show this again switch. booth keeps your choice with its settings, so the card stays away after updates",
+   "The WARM-UP badge next to the logo still opens the card any time"
+  ]
+ },
+ {
   "version": "0.65.1",
   "date": "2026-12-28",
   "notes": [
@@ -498,15 +506,6 @@
   "notes": [
    "Hover the red “Update … · Restart” button to read exactly what's in the update before you install it",
    "After you check for updates and one is found, its patch notes pop up on their own for a few seconds"
-  ]
- },
- {
-  "version": "0.43.0",
-  "date": "2026-12-09",
-  "notes": [
-   "Patch notes: hover the version button (top left, next to booth) to see what each update changed",
-   "When an update is ready, its notes show first, then your current version and earlier updates",
-   "Notes are kept for the last 40 updates"
   ]
  }
 ]

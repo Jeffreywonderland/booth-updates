@@ -1,6 +1,6 @@
 {
-  "version": "0.65.1",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.65.1.zip",
-  "sha256": "44777e0d8e189cff1ddaedad19b468570e7cc3e214bb125b32ea87ecf2651874",
-  "notes": "Smooth playback with the Rec.709 preview on: the camera colour is now built into the multicam preview, so it plays as plain video with no per-frame work (booth remakes your clip previews once in the background); When the colour is drawn live (Full quality), each video frame is drawn exactly once, timed to the frame, instead of up to twice per frame; Multicam preview cells are cropped on the graphics chip, with no extra copy of the picture"
+  "version": "0.65.2",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.65.2.zip",
+  "sha256": "7c368f93e82c6f155ca9c5d41f3c5dac460f5304007e527fa50c599e0c6679ab",
+  "notes": "The Warm-up welcome card has a Don't show this again switch. booth keeps your choice with its settings, so the card stays away after updates; The WARM-UP badge next to the logo still opens the card any time"
 }
