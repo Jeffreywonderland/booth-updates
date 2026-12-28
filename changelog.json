@@ -1,5 +1,14 @@
 [
  {
+  "version": "0.64.12",
+  "date": "2026-12-27",
+  "notes": [
+   "New switch in Export: Fade the sound at the ends. Off, the sound starts and stops right on the cut instead of fading out over the last second",
+   "Client presets remember it, and Autopilot follows the client's choice",
+   "Turning it off marks clips as changed, so you can re-export them without the fade"
+  ]
+ },
+ {
   "version": "0.64.11",
   "date": "2026-12-27",
   "notes": [
@@ -497,14 +506,6 @@
    "booth finds LUTs in Desktop, Documents, Movies and Insta360 Studio, DJI, GoPro and Final Cut Pro folders",
    "New built-in conversions: ARRI LogC3 and LogC4, Fujifilm F-Log and F-Log2, Blackmagic Film Gen 5, original Canon Log",
    "Remove a video file or a whole camera so booth doesn't use it (Set settings → Cameras); bring it back any time"
-  ]
- },
- {
-  "version": "0.41.1",
-  "date": "2026-12-09",
-  "notes": [
-   "Drag the Audio and Exports windows anywhere by their top bar",
-   "Shrink the Audio window to just its bar with –"
   ]
  }
 ]

@@ -1,6 +1,6 @@
 {
-  "version": "0.64.11",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.64.11.zip",
-  "sha256": "c1f248132cb88b373600795cc21cf065be6ae493653c176b3b54a433a84559ec",
-  "notes": "New export window: three big steps (what you're making, which shapes, quality) and where to save; Shapes are drawn as their real shape: tap the ones you want for every clip, or switch to Different per clip for a clip-by-clip grid; Client presets are big buttons at the top, and Save as preset stores your shapes, ProRes and folder in the client; The footer counts the videos before you export; Fix: a client's shapes now actually apply when you pick the client"
+  "version": "0.64.12",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.64.12.zip",
+  "sha256": "8b4c377fe561cec970b94aeb9f6fcb7bae44fcba9ba9c0cf9aa1ce8af9a956c6",
+  "notes": "New switch in Export: Fade the sound at the ends. Off, the sound starts and stops right on the cut instead of fading out over the last second; Client presets remember it, and Autopilot follows the client's choice; Turning it off marks clips as changed, so you can re-export them without the fade"
 }
