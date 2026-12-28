@@ -1,5 +1,14 @@
 [
  {
+  "version": "0.64.10",
+  "date": "2026-12-27",
+  "notes": [
+   "Full quality now plays smoothly at full resolution: booth makes full-res copies your Mac's video chip can play (camera files it can't, like Sony 4K 4:2:2 10-bit), clips first, in the background. Exports still use your originals",
+   "No more black flash at camera cuts: the next camera is decoded and ready before the cut",
+   "Playback waits for the first picture instead of starting on black"
+  ]
+ },
+ {
   "version": "0.64.9",
   "date": "2026-12-27",
   "notes": [
@@ -494,14 +503,6 @@
    "Zoom the Audio window waveforms from 2 minutes down to 50 ms (buttons, ⌘ + scroll or pinch)",
    "Zoomed in, you see the real sound waves plus a line for every video frame",
    "New −1 ms / +1 ms nudges"
-  ]
- },
- {
-  "version": "0.40.1",
-  "date": "2026-12-09",
-  "notes": [
-   "⌘Z undo and ⇧⌘Z redo work everywhere: sliders, sound toggles, settings and the timeline",
-   "booth's Edit menu now has Undo and Redo"
   ]
  }
 ]

@@ -1,6 +1,6 @@
 {
-  "version": "0.64.9",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.64.9.zip",
-  "sha256": "3b36b67657169e9c2a8e2a5eedfa1fa42dd2cab4c2adcb7e58fbaea554097e4d",
-  "notes": "Camera sound plays on the same audio clock as the music: no stutter when camera audio is mixed in; \u21c4 Swap cameras (Shift-X): same cuts, the two cameras swapped; no black at camera switches: the last picture holds until the next camera is ready, and in Full quality the next camera warms up 3 s ahead"
+  "version": "0.64.10",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.64.10.zip",
+  "sha256": "d827196448e91a9da389ba7855f7c67ecd6aa63fe45cbcf96f7df4b15b8e4b71",
+  "notes": "Full quality now plays smoothly at full resolution: booth makes full-res copies your Mac's video chip can play (camera files it can't, like Sony 4K 4:2:2 10-bit), clips first, in the background. Exports still use your originals; No more black flash at camera cuts: the next camera is decoded and ready before the cut; Playback waits for the first picture instead of starting on black"
 }
