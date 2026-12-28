@@ -1,6 +1,6 @@
 {
-  "version": "0.66.1",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.66.1.zip",
-  "sha256": "2eb6e551c2b27b91c635307a42abef99e9a5bfc13c2ebf7f110c5750cdcb5e57",
-  "notes": "Mac's own player: also fetches Apple's Quartz bindings when booth's Python doesn't have them"
+  "version": "0.66.2",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.66.2.zip",
+  "sha256": "13579906414ca67c26d01fa6a0294b4e41854ac2951a7e0ab05ecfdcc9da060c",
+  "notes": "Mac's own player: cameras that store a rotation tag (sideways mounts, phones) now play upright and framed correctly"
 }

@@ -1,5 +1,12 @@
 [
  {
+  "version": "0.66.2",
+  "date": "2026-12-28",
+  "notes": [
+   "Mac's own player: cameras that store a rotation tag (sideways mounts, phones) now play upright and framed correctly"
+  ]
+ },
+ {
   "version": "0.66.1",
   "date": "2026-12-28",
   "notes": [
@@ -496,14 +503,6 @@
   "date": "2026-12-09",
   "notes": [
    "booth is now by Jeffrey Wonderland & Alves"
-  ]
- },
- {
-  "version": "0.44.1",
-  "date": "2026-12-09",
-  "notes": [
-   "Easier install for friends: one line in Terminal downloads, installs and sets up booth",
-   "New installs no longer need Apple's developer tools or Homebrew: booth gets its own Python"
   ]
  }
 ]
