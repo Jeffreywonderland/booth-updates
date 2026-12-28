@@ -1,5 +1,15 @@
 [
  {
+  "version": "0.64.15",
+  "date": "2026-12-27",
+  "notes": [
+   "Smoother playback: booth now changes a camera's speed about 10x less often to keep it in step with the music (each change could make the picture stutter), and catches up faster after a cut",
+   "Picture and sound line up: the picture waits for the Mac's audio delay, measured automatically",
+   "New in the playback panel: Picture waits for the sound, with -10 ms / +10 ms to fine-tune it for headphones or Bluetooth speakers",
+   "Full-res copies are made at low priority so they don't slow down your playback"
+  ]
+ },
+ {
   "version": "0.64.14",
   "date": "2026-12-27",
   "notes": [
@@ -495,16 +505,6 @@
   "date": "2026-12-09",
   "notes": [
    "Opening a camera's Picture settings no longer sneaks into your next ⌘Z"
-  ]
- },
- {
-  "version": "0.42.2",
-  "date": "2026-12-09",
-  "notes": [
-   "⌘Z: switching Social clips / YouTube set can now be undone",
-   "A whole live-cut take undoes in one ⌘Z",
-   "Smart reframe preview undoes in one ⌘Z",
-   "First press of Play no longer changes your undo history"
   ]
  }
 ]

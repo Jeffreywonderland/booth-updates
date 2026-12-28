@@ -1,6 +1,6 @@
 {
-  "version": "0.64.14",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.64.14.zip",
-  "sha256": "1836c1784d4dfabacebf22b74d447187f8f1ec78fb48362e910e8b3d121a1adb",
-  "notes": "Fix: in Sync & trim, Hear this camera now follows your nudges live. Moving or trimming a camera while it plays re-lines its sound within a fraction of a second, without restarting the music; Turning camera mics on or off while playing no longer restarts the music either"
+  "version": "0.64.15",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.64.15.zip",
+  "sha256": "6696822fdaa3adbbd4d9228751dced1fff617f948c65f545d9fae3a246ce90fa",
+  "notes": "Smoother playback: booth now changes a camera's speed about 10x less often to keep it in step with the music (each change could make the picture stutter), and catches up faster after a cut; Picture and sound line up: the picture waits for the Mac's audio delay, measured automatically; New in the playback panel: Picture waits for the sound, with -10 ms / +10 ms to fine-tune it for headphones or Bluetooth speakers; Full-res copies are made at low priority so they don't slow down your playback"
 }
