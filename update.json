@@ -1,6 +1,6 @@
 {
-  "version": "0.64.12",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.64.12.zip",
-  "sha256": "8b4c377fe561cec970b94aeb9f6fcb7bae44fcba9ba9c0cf9aa1ce8af9a956c6",
-  "notes": "New switch in Export: Fade the sound at the ends. Off, the sound starts and stops right on the cut instead of fading out over the last second; Client presets remember it, and Autopilot follows the client's choice; Turning it off marks clips as changed, so you can re-export them without the fade"
+  "version": "0.64.13",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.64.13.zip",
+  "sha256": "5d0ce405de32e62f651244e0215e4896156d3ea7d994b331998e7acaa8d0cba3",
+  "notes": "Uploaded mark: tell booth which clips you've already posted or sent, so the next round skips them; On the Export page each clip has a Mark as uploaded button, and there's an Uploaded filter and a bulk button for selected clips; In Edit, uploaded clips move to their own Uploaded group at the bottom, and Exported has a Mark all uploaded button; Select all and Export approved skip uploaded clips, and the export window warns if you include one"
 }

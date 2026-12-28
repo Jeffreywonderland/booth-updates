@@ -1,5 +1,15 @@
 [
  {
+  "version": "0.64.13",
+  "date": "2026-12-27",
+  "notes": [
+   "Uploaded mark: tell booth which clips you've already posted or sent, so the next round skips them",
+   "On the Export page each clip has a Mark as uploaded button, and there's an Uploaded filter and a bulk button for selected clips",
+   "In Edit, uploaded clips move to their own Uploaded group at the bottom, and Exported has a Mark all uploaded button",
+   "Select all and Export approved skip uploaded clips, and the export window warns if you include one"
+  ]
+ },
+ {
   "version": "0.64.12",
   "date": "2026-12-27",
   "notes": [
@@ -496,16 +506,6 @@
    "⌘Z / ⇧⌘Z now undo and redo Sync & trim moves, drift fixes and trims",
    "…and music section and drop changes",
    "…and camera changes: renames, moving files, removing files"
-  ]
- },
- {
-  "version": "0.42.0",
-  "date": "2026-12-09",
-  "notes": [
-   "Insta360 I-Log and other official LUTs now show in the preview and exports (files ffmpeg couldn't read are cleaned up automatically)",
-   "booth finds LUTs in Desktop, Documents, Movies and Insta360 Studio, DJI, GoPro and Final Cut Pro folders",
-   "New built-in conversions: ARRI LogC3 and LogC4, Fujifilm F-Log and F-Log2, Blackmagic Film Gen 5, original Canon Log",
-   "Remove a video file or a whole camera so booth doesn't use it (Set settings → Cameras); bring it back any time"
   ]
  }
 ]
