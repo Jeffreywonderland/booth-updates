@@ -1,5 +1,13 @@
 [
  {
+  "version": "0.64.14",
+  "date": "2026-12-27",
+  "notes": [
+   "Fix: in Sync & trim, Hear this camera now follows your nudges live. Moving or trimming a camera while it plays re-lines its sound within a fraction of a second, without restarting the music",
+   "Turning camera mics on or off while playing no longer restarts the music either"
+  ]
+ },
+ {
   "version": "0.64.13",
   "date": "2026-12-27",
   "notes": [
@@ -497,15 +505,6 @@
    "A whole live-cut take undoes in one ⌘Z",
    "Smart reframe preview undoes in one ⌘Z",
    "First press of Play no longer changes your undo history"
-  ]
- },
- {
-  "version": "0.42.1",
-  "date": "2026-12-09",
-  "notes": [
-   "⌘Z / ⇧⌘Z now undo and redo Sync & trim moves, drift fixes and trims",
-   "…and music section and drop changes",
-   "…and camera changes: renames, moving files, removing files"
   ]
  }
 ]

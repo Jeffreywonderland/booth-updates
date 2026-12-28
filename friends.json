@@ -1,6 +1,6 @@
 {
-  "version": "0.64.13",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.64.13.zip",
-  "sha256": "5d0ce405de32e62f651244e0215e4896156d3ea7d994b331998e7acaa8d0cba3",
-  "notes": "Uploaded mark: tell booth which clips you've already posted or sent, so the next round skips them; On the Export page each clip has a Mark as uploaded button, and there's an Uploaded filter and a bulk button for selected clips; In Edit, uploaded clips move to their own Uploaded group at the bottom, and Exported has a Mark all uploaded button; Select all and Export approved skip uploaded clips, and the export window warns if you include one"
+  "version": "0.64.14",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.64.14.zip",
+  "sha256": "1836c1784d4dfabacebf22b74d447187f8f1ec78fb48362e910e8b3d121a1adb",
+  "notes": "Fix: in Sync & trim, Hear this camera now follows your nudges live. Moving or trimming a camera while it plays re-lines its sound within a fraction of a second, without restarting the music; Turning camera mics on or off while playing no longer restarts the music either"
 }
