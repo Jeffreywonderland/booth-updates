@@ -1,6 +1,6 @@
 {
-  "version": "0.66.5",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.66.5.zip",
-  "sha256": "1cbe007820662aea62fa6cf9f72f51ef00154649c3fa3163b87940aaf207b80f",
-  "notes": "No more pause when you change a camera while playing: booth readies the updated edit on a second player and hands over on the exact frame, in sync with the music; Volume changes no longer rebuild the preview; Fix: clips no longer start (or end) with a split-second flash of one camera and a quick zoom. The auto-edit gives that sliver to the next shot, and your existing clips are cleaned up when the set opens"
+  "version": "0.66.6",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.66.6.zip",
+  "sha256": "aa822d8b8cc9310c809bb000d643f2a278802926960f2d5baf34c437bc951e58",
+  "notes": "Feedback goes straight to Jeffrey: press Send in the Feedback window and booth delivers your notes and its log directly, no email needed (email stays as a backup); Update channels: Dev gets every update first, testers on Alpha get the versions the crew has tried. Switch from the WARM-UP card"
 }

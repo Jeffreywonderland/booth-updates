@@ -1,5 +1,13 @@
 [
  {
+  "version": "0.66.6",
+  "date": "2026-12-28",
+  "notes": [
+   "Feedback goes straight to Jeffrey: press Send in the Feedback window and booth delivers your notes and its log directly, no email needed (email stays as a backup)",
+   "Update channels: Dev gets every update first, testers on Alpha get the versions the crew has tried. Switch from the WARM-UP card"
+  ]
+ },
+ {
   "version": "0.66.5",
   "date": "2026-12-28",
   "notes": [
@@ -492,14 +500,6 @@
   "date": "2026-12-09",
   "notes": [
    "Complete app: gives booth more time to start the very first time after installing"
-  ]
- },
- {
-  "version": "0.46.1",
-  "date": "2026-12-09",
-  "notes": [
-   "Groundwork for the complete booth app (its own Python, libraries and FFmpeg inside)",
-   "booth's own window no longer hands over to Chrome inside the complete app; it explains what went wrong instead"
   ]
  }
 ]
