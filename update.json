@@ -1,6 +1,8 @@
 {
-  "version": "0.67.1",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.67.1.zip",
-  "sha256": "fa7a73680de8a137def5fa9e8c42e8def3d9574af3d9ce084eafc77ef29c08e8",
-  "notes": "Key screen: the key reads correctly however you type or paste it; Key field readable in dark mode"
+  "version": "0.68.0",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.68.0.bth",
+  "sha256": "3ae1ee13fc0a265036cd765b31ec6653788d0c6c1a34e7f3dc6d33fe4511a5fa",
+  "notes": "New Edit layout: steps in the middle of the top bar, the rest in the \u22ef menu; One play bar: play, cut to a camera, quality, View menu; Settings on the right are tabs: Clip, Auto-edit, Shot, Look, Text; Cameras view: the clip plus every camera, click one to cut (G switches); Works for every clip shape, wide or upright cameras, 1 to 9 cameras",
+  "enc": true,
+  "plain_sha256": "2d8721f4ed212fdb7d34667af6faea9a7e0d358785e18c6edfa803413d7c42ad"
 }

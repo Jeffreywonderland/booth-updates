@@ -1,5 +1,16 @@
 [
  {
+  "version": "0.68.0",
+  "date": "2026-12-28",
+  "notes": [
+   "New Edit layout: steps in the middle of the top bar, the rest in the ⋯ menu",
+   "One play bar: play, cut to a camera, quality, View menu",
+   "Settings on the right are tabs: Clip, Auto-edit, Shot, Look, Text",
+   "Cameras view: the clip plus every camera, click one to cut (G switches)",
+   "Works for every clip shape, wide or upright cameras, 1 to 9 cameras"
+  ]
+ },
+ {
   "version": "0.67.1",
   "date": "2026-12-28",
   "notes": [
@@ -496,14 +507,6 @@
    "Tidier top bar: one Appearance button, so Export never gets cut off on smaller screens",
    "Your sets: search and sort (recent, name, oldest, most left to export)",
    "The XML tab now says what it reads: Syncaila, Premiere, Resolve and Final Cut"
-  ]
- },
- {
-  "version": "0.46.5",
-  "date": "2026-12-09",
-  "notes": [
-   "Fixes booth's window not opening (it crashed on newer versions of its Mac window library)",
-   "The complete app is now tested by opening it exactly like a double-click before every release"
   ]
  }
 ]
