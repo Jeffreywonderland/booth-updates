@@ -1,8 +1,8 @@
 {
-  "version": "0.69.0",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.69.0.bth",
-  "sha256": "7974328c8c4cde9537945e456853ff355e16806bf56b6bc91db0a295d017f7ba",
-  "notes": "New Home: one place to drop the night's files, or Choose files; The three ways to start right underneath; Recent sets as a list with how many clips are left to export and a Continue button; Your latest set stays on top",
+  "version": "0.69.1",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.69.1.bth",
+  "sha256": "08a7f539f9ca62cf027d43968c591ea3c7e4c5d357b9c127e462025105f245f4",
+  "notes": "Drops that no camera filmed now sit in their own 'No camera footage' section, with which part of the night isn't covered; Select all and Export skip them",
   "enc": true,
-  "plain_sha256": "30a9a830752e383c867771b039c1844fe085291be948ae02f246f1b5b716073a"
+  "plain_sha256": "5d84f18cffeb79ed2f8e1c19aac59fbf6cf47cc34fbc90618557d71d3affda14"
 }
