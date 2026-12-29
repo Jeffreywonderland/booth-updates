@@ -1,6 +1,6 @@
 {
-  "version": "0.67.0",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.67.0.zip",
-  "sha256": "856d43a79e8487ae56a2874f235c5b1f684250fe236f409c571f9b92f097f1e7",
-  "notes": "Personal keys: booth now asks for the key Jeffrey sends you, plus a short tester agreement; Works offline for 14 days between key checks; Updates only for active keys; Licensed to your name on the home screen"
+  "version": "0.67.1",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.67.1.zip",
+  "sha256": "fa7a73680de8a137def5fa9e8c42e8def3d9574af3d9ce084eafc77ef29c08e8",
+  "notes": "Key screen: the key reads correctly however you type or paste it; Key field readable in dark mode"
 }

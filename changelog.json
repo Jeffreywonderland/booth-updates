@@ -1,5 +1,13 @@
 [
  {
+  "version": "0.67.1",
+  "date": "2026-12-28",
+  "notes": [
+   "Key screen: the key reads correctly however you type or paste it",
+   "Key field readable in dark mode"
+  ]
+ },
+ {
   "version": "0.67.0",
   "date": "2026-12-28",
   "notes": [
@@ -496,13 +504,6 @@
   "notes": [
    "Fixes booth's window not opening (it crashed on newer versions of its Mac window library)",
    "The complete app is now tested by opening it exactly like a double-click before every release"
-  ]
- },
- {
-  "version": "0.46.4",
-  "date": "2026-12-09",
-  "notes": [
-   "Complete app: fixes booth's engine not starting after installing"
   ]
  }
 ]
