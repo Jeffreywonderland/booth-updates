@@ -1,8 +1,8 @@
 {
-  "version": "0.68.1",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.68.1.bth",
-  "sha256": "aa72cb32ffb6816921650933bf8971ac35f2bb575b1c5ab6393a40b5fb6a27d5",
-  "notes": "Cameras view: the camera tiles now show live pictures for every kind of footage, in Full and Smooth; Tiles say when the camera previews are still being made",
+  "version": "0.69.0",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.69.0.bth",
+  "sha256": "7974328c8c4cde9537945e456853ff355e16806bf56b6bc91db0a295d017f7ba",
+  "notes": "New Home: one place to drop the night's files, or Choose files; The three ways to start right underneath; Recent sets as a list with how many clips are left to export and a Continue button; Your latest set stays on top",
   "enc": true,
-  "plain_sha256": "0fd3c37229be5a22c08407210e4c95f0a13e51aabdc13564c08083a6fd50df8b"
+  "plain_sha256": "30a9a830752e383c867771b039c1844fe085291be948ae02f246f1b5b716073a"
 }

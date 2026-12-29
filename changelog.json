@@ -1,5 +1,15 @@
 [
  {
+  "version": "0.69.0",
+  "date": "2026-12-29",
+  "notes": [
+   "New Home: one place to drop the night's files, or Choose files",
+   "The three ways to start right underneath",
+   "Recent sets as a list with how many clips are left to export and a Continue button",
+   "Your latest set stays on top"
+  ]
+ },
+ {
   "version": "0.68.1",
   "date": "2026-12-29",
   "notes": [
@@ -493,17 +503,6 @@
    "Your sync fixes, trims and camera layouts follow the files, and booth reuses the saved sync instead of re-reading the cameras",
    "Drives that come back under a new name (T7 → T7 1) are fixed automatically",
    "Works for camera sets and for Syncaila, Premiere, Resolve and Final Cut XMLs"
-  ]
- },
- {
-  "version": "0.48.0",
-  "date": "2026-12-10",
-  "notes": [
-   "Exports tell you when they're done: a Mac notification with a sound, even when booth is in the background (turn it off in Set settings → Project)",
-   "Time left on every export while it renders, and how long it took when done",
-   "Every finished file is listed in Exports with Play and Show in Finder",
-   "The tour closes as soon as you click anywhere else",
-   "New Appearance button icons"
   ]
  }
 ]
