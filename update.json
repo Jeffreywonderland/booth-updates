@@ -1,8 +1,8 @@
 {
-  "version": "0.68.0",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.68.0.bth",
-  "sha256": "3ae1ee13fc0a265036cd765b31ec6653788d0c6c1a34e7f3dc6d33fe4511a5fa",
-  "notes": "New Edit layout: steps in the middle of the top bar, the rest in the \u22ef menu; One play bar: play, cut to a camera, quality, View menu; Settings on the right are tabs: Clip, Auto-edit, Shot, Look, Text; Cameras view: the clip plus every camera, click one to cut (G switches); Works for every clip shape, wide or upright cameras, 1 to 9 cameras",
+  "version": "0.68.1",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.68.1.bth",
+  "sha256": "aa72cb32ffb6816921650933bf8971ac35f2bb575b1c5ab6393a40b5fb6a27d5",
+  "notes": "Cameras view: the camera tiles now show live pictures for every kind of footage, in Full and Smooth; Tiles say when the camera previews are still being made",
   "enc": true,
-  "plain_sha256": "2d8721f4ed212fdb7d34667af6faea9a7e0d358785e18c6edfa803413d7c42ad"
+  "plain_sha256": "0fd3c37229be5a22c08407210e4c95f0a13e51aabdc13564c08083a6fd50df8b"
 }
