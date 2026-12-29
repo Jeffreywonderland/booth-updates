@@ -1,6 +1,6 @@
 {
-  "version": "0.66.6",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.66.6.zip",
-  "sha256": "aa822d8b8cc9310c809bb000d643f2a278802926960f2d5baf34c437bc951e58",
-  "notes": "Feedback goes straight to Jeffrey: press Send in the Feedback window and booth delivers your notes and its log directly, no email needed (email stays as a backup); Update channels: Dev gets every update first, testers on Alpha get the versions the crew has tried. Switch from the WARM-UP card"
+  "version": "0.67.0",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.67.0.zip",
+  "sha256": "856d43a79e8487ae56a2874f235c5b1f684250fe236f409c571f9b92f097f1e7",
+  "notes": "Personal keys: booth now asks for the key Jeffrey sends you, plus a short tester agreement; Works offline for 14 days between key checks; Updates only for active keys; Licensed to your name on the home screen"
 }

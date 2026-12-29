@@ -1,5 +1,15 @@
 [
  {
+  "version": "0.67.0",
+  "date": "2026-12-28",
+  "notes": [
+   "Personal keys: booth now asks for the key Jeffrey sends you, plus a short tester agreement",
+   "Works offline for 14 days between key checks",
+   "Updates only for active keys",
+   "Licensed to your name on the home screen"
+  ]
+ },
+ {
   "version": "0.66.6",
   "date": "2026-12-28",
   "notes": [
@@ -493,13 +503,6 @@
   "date": "2026-12-09",
   "notes": [
    "Complete app: fixes booth's engine not starting after installing"
-  ]
- },
- {
-  "version": "0.46.3",
-  "date": "2026-12-09",
-  "notes": [
-   "Complete app: gives booth more time to start the very first time after installing"
   ]
  }
 ]
