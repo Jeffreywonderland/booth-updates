@@ -1,8 +1,8 @@
 {
-  "version": "0.69.1",
-  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.69.1.bth",
-  "sha256": "08a7f539f9ca62cf027d43968c591ea3c7e4c5d357b9c127e462025105f245f4",
-  "notes": "Drops that no camera filmed now sit in their own 'No camera footage' section, with which part of the night isn't covered; Select all and Export skip them",
+  "version": "0.70.0",
+  "url": "https://raw.githubusercontent.com/Jeffreywonderland/booth-updates/main/releases/booth-code-0.70.0.bth",
+  "sha256": "58812430ddcc4404f849ac25c5c453bce895847fa712a7f634cb6550ed09230c",
+  "notes": "The dot in the logo keeps time: breathes on Home, pulses at your set's tempo, follows the beat while playing; Sync you can watch: each camera file lands on the night as booth places it; Editing: the red frame glides between cameras, cuts sweep across the timeline, tabs slide; Exports: render bars fill like meters, finished clips land on the beat, counts tick; Home: sets fade in, the drop box glows when you drag files; Animations switch in the \u22ef menu; follows the Mac's Reduce motion",
   "enc": true,
-  "plain_sha256": "5d84f18cffeb79ed2f8e1c19aac59fbf6cf47cc34fbc90618557d71d3affda14"
+  "plain_sha256": "9897d932238bcb4d6cf8963d27e8a01890538567e241010c7671a9a2b5cecb1c"
 }

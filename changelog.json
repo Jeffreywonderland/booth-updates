@@ -1,5 +1,17 @@
 [
  {
+  "version": "0.70.0",
+  "date": "2026-12-30",
+  "notes": [
+   "The dot in the logo keeps time: breathes on Home, pulses at your set's tempo, follows the beat while playing",
+   "Sync you can watch: each camera file lands on the night as booth places it",
+   "Editing: the red frame glides between cameras, cuts sweep across the timeline, tabs slide",
+   "Exports: render bars fill like meters, finished clips land on the beat, counts tick",
+   "Home: sets fade in, the drop box glows when you drag files",
+   "Animations switch in the ⋯ menu; follows the Mac's Reduce motion"
+  ]
+ },
+ {
   "version": "0.69.1",
   "date": "2026-12-29",
   "notes": [
@@ -490,16 +502,6 @@
    "Faster syncing: booth reads several cameras at once and remembers each file's sound. In our 12-hour test the first sync took less than half the time, and later re-syncs of the same footage are about 4x faster",
    "Tidier right panel: Clip, Auto-edit, Selected shot, Look and Text fold away and show a one-line summary (booth remembers which you keep open)",
    "Cleaner left panel buttons, and small layout fixes in Set settings"
-  ]
- },
- {
-  "version": "0.50.0",
-  "date": "2026-12-10",
-  "notes": [
-   "Earlier versions: booth now keeps backup copies of every project on this Mac, about every 10 minutes while you edit, plus how it was when you opened it",
-   "Restore one from Set settings → Project → Earlier versions, or from a set's ⋯ menu on the home screen",
-   "What you have now is kept as a version before restoring, so you can always switch back",
-   "Old copies thin out by themselves (all of the last 2 hours, then hourly, then daily for 2 months), and renamed projects keep their versions"
   ]
  }
 ]
